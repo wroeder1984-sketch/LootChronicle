@@ -1,3 +1,4 @@
+
 # ⚔️ Loot Chronicle
 
 ### Your collection. Your characters. Your lockouts. All in one place.
@@ -44,31 +45,25 @@ Focus on playing and collecting – let Loot Chronicle keep everything organized
 
 ### Farming and lockout management
 
-<!-- Farming list screenshot will be added here -->
+![Farming List](screenshots/farming-list.png)
 
 Keep track of your farming attempts across multiple characters. See which characters are available, which are locked and when the next reset takes place.
 
 ### Mount collection
 
-<!-- Mount collection screenshot will be added here -->
+![Mount Collection](screenshots/mount-collection.png)
 
 Browse mounts from Classic through Legion, discover acquisition methods and manage your personal collection.
 
 ### Character management
 
-<!-- Character management screenshot will be added here -->
+![Character Management](screenshots/characters.png)
 
 Manage your main character and all your alts in one place.
 
-### Farming statistics and probabilities
-
-<!-- Probability screenshot will be added here -->
-
-Track your attempts and calculate your cumulative chances of obtaining a mount.
-
 ### Customizable appearance
 
-<!-- Settings screenshot will be added here -->
+![Settings](screenshots/settings.png)
 
 Customize colors, themes and font sizes to suit your preferences.
 
