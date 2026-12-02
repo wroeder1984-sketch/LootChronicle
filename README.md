@@ -1,2 +1,288 @@
-# LootChronicle
-LootChronicle
+# ⚔️ Loot Chronicle
+
+### Your collection. Your characters. Your lockouts. All in one place.
+
+![Version](https://img.shields.io/badge/Version-0.1.0_Alpha-orange)
+![WoW](https://img.shields.io/badge/WoW-Legion_7.3.5-blue)
+![Server](https://img.shields.io/badge/Server-Tauri_WoW-purple)
+![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
+![Price](https://img.shields.io/badge/Price-Free-green)
+
+**🌐 Language:** 🇬🇧 English | [🇩🇪 Deutsch](README_DE.md) | [🇪🇸 Español](README_ES.md)
+
+---
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Loot_Chronicle_0.1.0-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+
+**Free · Portable · No installation required**
+
+---
+
+## ⚔️ Put an end to farming chaos!
+
+Are you tired of losing track of your farming runs across multiple characters?
+
+- Has my alt already killed Malygos this week?
+- Is my Demon Hunter's Karazhan lockout still available?
+- Which characters can still farm Invincible?
+- Which mounts have I already farmed during this lockout?
+- Have I completed all my daily farming attempts?
+- How many attempts have I made without getting my mount?
+- And in the future: Which characters have already farmed the left or right Binding of the Windseeker for Thunderfury?
+
+**That's exactly why Loot Chronicle was created!**
+
+No more messy spreadsheets, handwritten notes or constantly logging into different characters just to check their raid lockouts.
+
+Loot Chronicle brings your collection, characters, farming attempts and lockouts together in one central application.
+
+Focus on playing and collecting – let Loot Chronicle keep everything organized.
+
+---
+
+## 📸 Screenshots
+
+### Farming and lockout management
+
+<!-- Farming list screenshot will be added here -->
+
+Keep track of your farming attempts across multiple characters. See which characters are available, which are locked and when the next reset takes place.
+
+### Mount collection
+
+<!-- Mount collection screenshot will be added here -->
+
+Browse mounts from Classic through Legion, discover acquisition methods and manage your personal collection.
+
+### Character management
+
+<!-- Character management screenshot will be added here -->
+
+Manage your main character and all your alts in one place.
+
+### Farming statistics and probabilities
+
+<!-- Probability screenshot will be added here -->
+
+Track your attempts and calculate your cumulative chances of obtaining a mount.
+
+### Customizable appearance
+
+<!-- Settings screenshot will be added here -->
+
+Customize colors, themes and font sizes to suit your preferences.
+
+---
+
+## ✨ Features
+
+### 🗓️ Farming and lockout management
+
+- Personal farming list
+- Multiple character management
+- Character-specific farming attempts
+- Daily and weekly lockouts
+- Available and locked character overview
+- Reset countdowns
+- Configurable reset times
+- Farming attempt statistics
+- Drop probability calculations
+- Undo accidentally recorded attempts
+
+### 🐉 Mount collection
+
+- Extensive mount catalog from Classic through Legion
+- Mount images and detailed information
+- Collection progress tracking
+- Favorites management
+- Drop rates and acquisition methods
+- Boss, raid, dungeon and zone information
+- Expansion, faction and source filters
+- Search functionality
+- Hide and restore unwanted mounts
+- Integrated error reporting
+
+### ⚙️ Application features
+
+- Automatic saving
+- Manual and automatic backups
+- Backup restoration
+- Customizable colors and font sizes
+- Automatic and manual update checks
+- English, German and Spanish language support
+- Core functionality available offline
+- No account registration
+- No subscription
+- No paid premium features
+
+---
+
+## ⚠️ Public Alpha – Please read
+
+Loot Chronicle is currently in its first public alpha development phase.
+
+The mount catalog already contains entries from A to Z.
+
+**However, only mounts starting with the letter A have been manually reviewed and corrected so far.**
+
+Other mounts may contain inaccurate information regarding drop rates, acquisition methods, farming intervals, lockouts, images and availability on Tauri WoW.
+
+Even reviewed entries may still contain errors.
+
+The catalog will be improved continuously through future updates.
+
+Software bugs and data loss cannot be completely ruled out during the alpha phase. Regular backups are strongly recommended.
+
+Community feedback is highly appreciated!
+
+---
+
+## 📥 Download and installation
+
+### [Download Loot Chronicle v0.1.0 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+
+1. Download `LootChronicle-v0.1.0-alpha-win-x64.zip` from the Assets section.
+2. Extract the entire ZIP archive into a folder of your choice.
+3. Launch `LootChronicle.exe`.
+4. Select your preferred language.
+5. Add your characters.
+6. Select your favorite mounts.
+7. Start tracking your farming attempts!
+
+No installation is required. The necessary .NET runtime is included.
+
+### System requirements
+
+| Requirement | Details |
+|---|---|
+| Operating system | Windows 11 or compatible Windows 10 |
+| Architecture | 64-bit |
+| Framework | .NET 10 / WPF |
+| Internet connection | Optional for core functionality |
+| WoW account credentials | Not required |
+
+Windows SmartScreen may display a warning because the application is new and unsigned.
+
+---
+
+## ❓ Frequently asked questions
+
+### Is Loot Chronicle a World of Warcraft addon?
+
+No. Loot Chronicle is a standalone Windows application.
+
+### Does it automatically read my raid lockouts?
+
+No. Farming attempts and collection progress are recorded manually. Loot Chronicle calculates and displays lockouts based on your recorded attempts, catalog data and configured reset times.
+
+### Do I need to enter my WoW account credentials?
+
+No. Loot Chronicle does not require your World of Warcraft account credentials.
+
+### Can I use Loot Chronicle offline?
+
+Yes. The core collection and farming features work offline. Update checks and external links require an internet connection.
+
+### Where are my personal data stored?
+
+Your personal data are stored locally in:
+
+`%LOCALAPPDATA%\LootChronicle`
+
+### Will I lose my collection when updating?
+
+Your personal data are stored separately from the executable and should be preserved during updates. Creating a backup before updating is recommended.
+
+### Is Loot Chronicle free?
+
+Yes. Loot Chronicle is free and is intended to remain free. Donations are entirely optional.
+
+---
+
+## 🗺️ Roadmap
+
+### Available now
+
+- [x] Mount collection
+- [x] Personal farming list
+- [x] Character management
+- [x] Daily and weekly lockout tracking
+- [x] Farming statistics
+- [x] Drop probability calculations
+- [x] Backup and restoration
+- [x] Update notifications
+- [x] English, German and Spanish language support
+
+### Planned features
+
+- [ ] Complete manual review of the mount catalog
+- [ ] Battle pet collection
+- [ ] Toy collection
+- [ ] Legendary item tracking
+- [ ] Character-specific legendary farming
+- [ ] Legendary component tracking
+- [ ] Thunderfury farming management
+- [ ] Advanced farming and lockout management
+- [ ] Additional statistics
+- [ ] User interface improvements
+
+The roadmap may change based on development progress and community feedback.
+
+---
+
+## 💬 Feedback and community
+
+Loot Chronicle is an independent hobby project built by a World of Warcraft player and collector.
+
+Your feedback helps shape the future of the application.
+
+Found an incorrect drop rate, an unavailable mount, a wrong lockout or a software bug?
+
+Use the integrated reporting feature or contact me directly.
+
+**📧 lootchronicle@gmail.com**
+
+Feature requests and suggestions are always welcome!
+
+---
+
+## ❤️ Support Loot Chronicle
+
+Loot Chronicle is free and is intended to remain free.
+
+If you enjoy the application and would like to support its continued development, voluntary donations are greatly appreciated.
+
+[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/lootchronicle)
+
+[![PayPal](https://img.shields.io/badge/Support-PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/lootchronicle)
+
+Donations are entirely optional. No features are locked behind payments.
+
+---
+
+## 🔗 Useful links
+
+- [Download Loot Chronicle](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+- [All releases](https://github.com/wroeder1984-sketch/LootChronicle/releases)
+- [🇩🇪 German documentation](README_DE.md)
+- [🇪🇸 Spanish documentation](README_ES.md)
+
+---
+
+## ⚖️ Disclaimer
+
+Loot Chronicle is an independent fan project and is not affiliated with, endorsed by or sponsored by Blizzard Entertainment or Tauri WoW.
+
+World of Warcraft and related trademarks, artwork and game assets belong to their respective owners.
+
+The Cinzel font is distributed under the SIL Open Font License. The corresponding license file is included in the download.
+
+---
+
+# ⚔️ LOOT CHRONICLE
+
+**Your collection. Your characters. Your lockouts. All in one place.**
+
+*Built by a collector, for collectors.*
+
+**Happy collecting and good luck with your drops!**
