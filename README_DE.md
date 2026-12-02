@@ -44,25 +44,25 @@ Konzentriere dich auf das Spielen und Sammeln – Loot Chronicle kümmert sich u
 
 ### Farming- und ID-Verwaltung
 
-![Farming-Liste](screenshots/farming-list.png)
+<!-- ![Farming-Liste](screenshots/farming-list.png) -->
 
 Behalte deine Farmversuche mit mehreren Charakteren im Überblick. Sieh sofort, welche Charaktere verfügbar sind, welche bereits eine ID haben und wann der nächste Reset stattfindet.
 
 ### Mount-Sammlung
 
-![Mount-Sammlung](screenshots/mount-collection.png)
+<!-- ![Mount-Sammlung](screenshots/mount-collection.png) -->
 
 Durchstöbere Reittiere von Classic bis Legion, entdecke ihre Bezugsquellen und verwalte deine persönliche Sammlung.
 
 ### Charakterverwaltung
 
-![Charakterverwaltung](screenshots/characters.png)
+<!-- ![Charakterverwaltung](screenshots/characters.png) -->
 
 Verwalte deinen Hauptcharakter und sämtliche Twinks an einem Ort.
 
 ### Individuelles Erscheinungsbild
 
-![Einstellungen](screenshots/settings.png)
+<!-- ![Einstellungen](screenshots/settings.png) -->
 
 Passe Farben, Farbschemata und Schriftgrößen an deine persönlichen Vorlieben an.
 
