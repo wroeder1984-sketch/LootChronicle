@@ -44,7 +44,7 @@ Concéntrate en jugar y coleccionar. Loot Chronicle te ayuda a mantener todo org
 
 ### Gestión de farmeo y bloqueos
 
-<!-- ![Lista de farmeo](screenshots/farming-list.png) -->
+![Lista de farmeo](screenshots/farming-list.png)
 
 Controla tus intentos de farmeo con varios personajes. Consulta de un vistazo qué personajes están disponibles, cuáles están bloqueados y cuándo tendrá lugar el próximo reinicio.
 
@@ -56,13 +56,13 @@ Explora monturas desde Classic hasta Legion, descubre sus métodos de obtención
 
 ### Gestión de personajes
 
-<!-- ![Gestión de personajes](screenshots/characters.png) -->
+![Gestión de personajes](screenshots/characters.png)
 
 Gestiona tu personaje principal y todos tus personajes secundarios en un solo lugar.
 
 ### Apariencia personalizable
 
-<!-- ![Configuración](screenshots/settings.png) -->
+![Configuración](screenshots/settings.png)
 
 Personaliza los colores, los temas y los tamaños de letra según tus preferencias.
 
