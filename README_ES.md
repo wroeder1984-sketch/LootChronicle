@@ -18,6 +18,15 @@
 
 ---
 
+## 📝 Novedades de 0.1.1 Alpha
+
+- **Catálogo:** Revisadas todas las monturas cuyos nombres empiezan por **A o B**; el resto del catálogo todavía no se ha revisado manualmente.
+- **Corrección:** Las monturas eliminadas del catálogo ya no aparecen en la aplicación.
+
+[Historial completo de cambios y versiones anteriores](CHANGELOG.md)
+
+---
+
 ## ⚔️ ¡Pon fin al caos del farmeo!
 
 ¿Estás cansado de perder la cuenta de tus intentos de farmeo con varios personajes?
@@ -117,7 +126,7 @@ Loot Chronicle se encuentra actualmente en su primera fase de desarrollo alfa p�
 
 El catálogo ya contiene monturas de la A a la Z.
 
-**Sin embargo, hasta ahora solo se han revisado y corregido manualmente las monturas que empiezan por la letra A.**
+**Se han revisado y corregido manualmente todas las monturas cuyos nombres empiezan por A o B. El resto del catálogo todavía no se ha revisado manualmente.**
 
 Las demás monturas pueden contener información incorrecta sobre probabilidades de botín, métodos de obtención, intervalos de farmeo, bloqueos, imágenes y disponibilidad en Tauri WoW.
 
