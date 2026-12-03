@@ -239,6 +239,8 @@ Use the integrated reporting feature or contact me directly.
 
 Feature requests and suggestions are always welcome!
 
+[Join the Loot Chronicle Discord](https://discord.gg/ZBUZF6MrjV) for release updates, bug reports, feature suggestions and farming achievements.
+
 ---
 
 ## ❤️ Support Loot Chronicle
