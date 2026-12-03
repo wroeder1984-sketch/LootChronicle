@@ -19,6 +19,15 @@
 
 ---
 
+## 📝 New in 0.1.1 Alpha
+
+- **Catalog:** All mounts starting with **A or B** revised; the remaining catalog has not yet been manually reviewed.
+- **Fixed:** Mounts deleted from the catalog no longer appear in the application.
+
+[Full changelog and previous versions](CHANGELOG.md)
+
+---
+
 ## ⚔️ Put an end to farming chaos!
 
 Are you tired of losing track of your farming runs across multiple characters?
@@ -118,7 +127,7 @@ Loot Chronicle is currently in its first public alpha development phase.
 
 The mount catalog already contains entries from A to Z.
 
-**However, only mounts starting with the letter A have been manually reviewed and corrected so far.**
+**All mounts starting with A or B have been manually reviewed and revised. The remaining catalog has not yet been manually reviewed.**
 
 Other mounts may contain inaccurate information regarding drop rates, acquisition methods, farming intervals, lockouts, images and availability on Tauri WoW.
 
