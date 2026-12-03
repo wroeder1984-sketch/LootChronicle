@@ -18,6 +18,15 @@
 
 ---
 
+## 📝 Neu in 0.1.1 Alpha
+
+- **Katalog:** Alle Mounts mit **A und B** überarbeitet; der restliche Katalog ist noch unbearbeitet.
+- **Fehler behoben:** Aus dem Katalog gelöschte Mounts werden im Programm nicht mehr angezeigt.
+
+[Vollständiges Änderungsprotokoll und frühere Versionen](CHANGELOG.md)
+
+---
+
 ## ⚔️ Schluss mit dem Farming-Chaos!
 
 Kennst du das auch? Du farmst regelmäßig mit mehreren Charakteren und verlierst irgendwann den Überblick?
@@ -117,7 +126,7 @@ Loot Chronicle befindet sich derzeit in seiner ersten öffentlichen Alpha-Entwic
 
 Der Mount-Katalog enthält bereits Einträge von A bis Z.
 
-**Bislang wurden jedoch ausschließlich Mounts mit dem Anfangsbuchstaben A manuell überprüft und überarbeitet.**
+**Alle Mounts mit den Anfangsbuchstaben A und B wurden manuell überprüft und überarbeitet. Der restliche Katalog ist noch unbearbeitet.**
 
 Bei den übrigen Mounts können Informationen zu Dropchancen, Bezugsquellen, Farm-Intervallen, IDs, Bildern und der Verfügbarkeit auf Tauri WoW noch fehlerhaft sein.
 
