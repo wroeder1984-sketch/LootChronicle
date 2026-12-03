@@ -2,7 +2,7 @@
 
 ### Deine Sammlung. Deine Charaktere. Deine IDs. Alles an einem Ort.
 
-![Version](https://img.shields.io/badge/Version-0.1.0_Alpha-orange)
+![Version](https://img.shields.io/badge/Version-0.1.1_Alpha-orange)
 ![WoW](https://img.shields.io/badge/WoW-Legion_7.3.5-blue)
 ![Server](https://img.shields.io/badge/Server-Tauri_WoW-purple)
 ![Plattform](https://img.shields.io/badge/Plattform-Windows_x64-blue)
@@ -12,7 +12,7 @@
 
 ---
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Loot_Chronicle_0.1.0-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Loot_Chronicle_0.1.1-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
 
 **Kostenlos · Portabel · Keine Installation erforderlich**
 
@@ -135,9 +135,9 @@ Feedback aus der Community ist herzlich willkommen!
 
 ## 📥 Download und Installation
 
-### [Loot Chronicle v0.1.0 Alpha herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+### [Loot Chronicle v0.1.1 Alpha herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
 
-1. Lade `LootChronicle-v0.1.0-alpha-win-x64.zip` unter Assets herunter.
+1. Lade `LootChronicle-v0.1.1-alpha-win-x64.zip` unter Assets herunter.
 2. Entpacke die ZIP-Datei vollständig in einen Ordner deiner Wahl.
 3. Starte `LootChronicle.exe`.
 4. Wähle deine bevorzugte Sprache.
@@ -258,7 +258,7 @@ Spenden sind selbstverständlich freiwillig. Es gibt keine Funktionen, die nur g
 
 ## 🔗 Nützliche Links
 
-- [Loot Chronicle herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+- [Loot Chronicle herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
 - [Alle veröffentlichten Versionen](https://github.com/wroeder1984-sketch/LootChronicle/releases)
 - [🇬🇧 Englische Dokumentation](README.md)
 - [🇪🇸 Spanische Dokumentation](README_ES.md)
