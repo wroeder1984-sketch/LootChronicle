@@ -3,7 +3,7 @@
 
 ### Your collection. Your characters. Your lockouts. All in one place.
 
-![Version](https://img.shields.io/badge/Version-0.1.0_Alpha-orange)
+![Version](https://img.shields.io/badge/Version-0.1.1_Alpha-orange)
 ![WoW](https://img.shields.io/badge/WoW-Legion_7.3.5-blue)
 ![Server](https://img.shields.io/badge/Server-Tauri_WoW-purple)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
@@ -13,7 +13,7 @@
 
 ---
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Loot_Chronicle_0.1.0-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Loot_Chronicle_0.1.1-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
 
 **Free · Portable · No installation required**
 
@@ -134,9 +134,9 @@ Community feedback is highly appreciated!
 
 ## 📥 Download and installation
 
-### [Download Loot Chronicle v0.1.0 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+### [Download Loot Chronicle v0.1.1 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
 
-1. Download `LootChronicle-v0.1.0-alpha-win-x64.zip` from the Assets section.
+1. Download `LootChronicle-v0.1.1-alpha-win-x64.zip` from the Assets section.
 2. Extract the entire ZIP archive into a folder of your choice.
 3. Launch `LootChronicle.exe`.
 4. Select your preferred language.
@@ -259,7 +259,7 @@ Donations are entirely optional. No features are locked behind payments.
 
 ## 🔗 Useful links
 
-- [Download Loot Chronicle](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+- [Download Loot Chronicle](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
 - [All releases](https://github.com/wroeder1984-sketch/LootChronicle/releases)
 - [🇩🇪 German documentation](README_DE.md)
 - [🇪🇸 Spanish documentation](README_ES.md)
