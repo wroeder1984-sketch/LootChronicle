@@ -2,7 +2,7 @@
 
 ### Tu colección. Tus personajes. Tus bloqueos. Todo en un solo lugar.
 
-![Version](https://img.shields.io/badge/Versión-0.1.0_Alpha-orange)
+![Version](https://img.shields.io/badge/Versión-0.1.1_Alpha-orange)
 ![WoW](https://img.shields.io/badge/WoW-Legion_7.3.5-blue)
 ![Servidor](https://img.shields.io/badge/Servidor-Tauri_WoW-purple)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Windows_x64-blue)
@@ -12,7 +12,7 @@
 
 ---
 
-[![Descargar](https://img.shields.io/badge/DESCARGAR-Loot_Chronicle_0.1.0-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+[![Descargar](https://img.shields.io/badge/DESCARGAR-Loot_Chronicle_0.1.1-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
 
 **Gratis · Portátil · No requiere instalación**
 
@@ -135,9 +135,9 @@ Durante la fase alfa no se pueden descartar completamente los errores de softwar
 
 ## 📥 Descarga e instalación
 
-### [Descargar Loot Chronicle v0.1.0 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+### [Descargar Loot Chronicle v0.1.1 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
 
-1. Descarga `LootChronicle-v0.1.0-alpha-win-x64.zip` desde la sección Assets.
+1. Descarga `LootChronicle-v0.1.1-alpha-win-x64.zip` desde la sección Assets.
 2. Extrae todo el contenido del archivo ZIP en una carpeta de tu elección.
 3. Ejecuta `LootChronicle.exe`.
 4. Selecciona tu idioma preferido.
@@ -258,7 +258,7 @@ Las donaciones son completamente opcionales. No hay funciones exclusivas de pago
 
 ## 🔗 Enlaces útiles
 
-- [Descargar Loot Chronicle](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.0-alpha)
+- [Descargar Loot Chronicle](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
 - [Todas las versiones publicadas](https://github.com/wroeder1984-sketch/LootChronicle/releases)
 - [🇬🇧 Documentación en inglés](README.md)
 - [🇩🇪 Documentación en alemán](README_DE.md)
