@@ -2,6 +2,39 @@
 
 Changes are listed by release, newest first. Each release includes English, German and Spanish notes.
 
+## [0.2.0 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha) — 2026-12-04
+
+### English
+
+- **Mount catalog revised from A to Z:** Updated expansion assignments, acquisition details and farming data.
+- **Expansion selection at startup:** Choose Classic through Legion and optionally hide mounts introduced after your selected expansion. Useful for players on servers running an earlier expansion.
+- Change the selection and expansion limit later in Settings. Collection progress, favorites and recorded attempts are preserved.
+- Language selection is available in the startup dialog.
+- **The catalog may still contain errors and duplicate entries. Please report incorrect information or duplicates using the built-in report function or the community channels.**
+
+The expansion filter does not guarantee mount availability or identical acquisition methods on every private server. Loot Chronicle remains a manual, standalone Windows application.
+
+### Deutsch
+
+- **Mount-Katalog von A bis Z überarbeitet:** Erweiterungszuordnungen, Bezugsquellen und Farming-Angaben aktualisiert.
+- **Erweiterungsauswahl beim Start:** Classic bis Legion auswählen und auf Wunsch Mounts späterer Erweiterungen ausblenden. Praktisch für Spieler auf Servern mit einem früheren Erweiterungsstand.
+- Auswahl und Begrenzung sind später in den Einstellungen änderbar. Sammlungsfortschritt, Favoriten und Farmversuche bleiben erhalten.
+- Sprachauswahl bereits im Startdialog.
+- **Es können weiterhin Katalogfehler und doppelte Einträge enthalten sein. Bitte meldet falsche Angaben oder Duplikate über die integrierte Meldefunktion oder die Community-Kanäle.**
+
+Der Erweiterungsfilter garantiert keine identische Verfügbarkeit oder Beschaffung auf jedem Privatserver. Loot Chronicle bleibt eine eigenständige Windows-Anwendung zur manuellen Erfassung.
+
+### Español
+
+- **Catálogo de monturas revisado de la A a la Z:** Actualizadas las expansiones, las fuentes y los datos de farmeo.
+- **Selección de expansión al iniciar:** Elige desde Classic hasta Legion y oculta opcionalmente las monturas de expansiones posteriores. Útil para servidores con una expansión anterior.
+- Puedes cambiar la selección y el límite en Configuración. Se conservan la colección, los favoritos y el historial de intentos.
+- Selección de idioma en la ventana inicial.
+- **El catálogo todavía puede contener errores y entradas duplicadas. Informa de los datos incorrectos o duplicados mediante la función integrada o los canales de la comunidad.**
+
+El filtro de expansión no garantiza la misma disponibilidad ni los mismos métodos de obtención en todos los servidores privados. Loot Chronicle sigue siendo una aplicación independiente de Windows para registrar datos manualmente.
+
+
 ## [0.1.1 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha) — 2026-12-03
 
 ### English

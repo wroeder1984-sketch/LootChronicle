@@ -2,9 +2,9 @@
 
 ### Tu colección. Tus personajes. Tus bloqueos. Todo en un solo lugar.
 
-![Version](https://img.shields.io/badge/Versión-0.1.1_Alpha-orange)
-![WoW](https://img.shields.io/badge/WoW-Legion_7.3.5-blue)
-![Servidor](https://img.shields.io/badge/Servidor-Tauri_WoW-purple)
+![Version](https://img.shields.io/badge/Versión-0.2.0_Alpha-orange)
+![WoW](https://img.shields.io/badge/Expansiones-Classic_a_Legion-blue)
+![Servers](https://img.shields.io/badge/Servidores-Varios_servidores_privados-purple)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Windows_x64-blue)
 ![Precio](https://img.shields.io/badge/Precio-Gratis-green)
 
@@ -12,16 +12,20 @@
 
 ---
 
-[![Descargar](https://img.shields.io/badge/DESCARGAR-Loot_Chronicle_0.1.1-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
+[![Descargar](https://img.shields.io/badge/DESCARGAR-Loot_Chronicle_0.2.0-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha)
 
 **Gratis · Portátil · No requiere instalación**
 
 ---
 
-## 📝 Novedades de 0.1.1 Alpha
+## 📝 Novedades de 0.2.0 Alpha
 
-- **Catálogo:** Revisadas todas las monturas cuyos nombres empiezan por **A o B**; el resto del catálogo todavía no se ha revisado manualmente.
-- **Corrección:** Las monturas eliminadas del catálogo ya no aparecen en la aplicación.
+- **Catálogo revisado de la A a la Z:** Revisadas las expansiones, los métodos de obtención y los datos de farmeo del catálogo de monturas.
+- **Selecciona tu expansión al iniciar:** Elige Classic, The Burning Crusade, WotLK, Cataclysm, MoP, WoD o Legion y oculta opcionalmente las monturas de expansiones posteriores. Útil para servidores con una expansión anterior.
+- **Puedes cambiarlo después:** La expansión y el límite se pueden modificar en Configuración. Se conservan la colección, los favoritos y el historial de intentos.
+- **Idioma desde el inicio:** Inglés, alemán y español disponibles en la ventana de selección inicial.
+
+**Por favor, informa de errores y entradas duplicadas. Aunque el catálogo se ha revisado, todavía puede contener errores, duplicados o datos incorrectos sobre fuentes y disponibilidad en cada servidor.**
 
 [Historial completo de cambios y versiones anteriores](CHANGELOG.md)
 
@@ -122,37 +126,26 @@ Personaliza los colores, los temas y los tamaños de letra según tus preferenci
 
 ## ⚠️ Alfa pública – Información importante
 
-Loot Chronicle se encuentra actualmente en su primera fase de desarrollo alfa pública.
+Loot Chronicle sigue en fase alfa pública. El catálogo de monturas ya se ha revisado de la A a la Z, pero **todavía puede contener errores, duplicados o información inexacta** sobre probabilidades de botín, métodos de obtención, expansiones, intervalos de farmeo, bloqueos, imágenes y disponibilidad.
 
-El catálogo ya contiene monturas de la A a la Z.
+El catálogo abarca desde Classic hasta Legion. Selecciona tu expansión para ocultar monturas posteriores al jugar en servidores privados con distintas expansiones. La disponibilidad, las monturas personalizadas y las fuentes pueden variar según el servidor y deben comprobarse por separado. Con el límite de expansión activado, se ocultan las entradas cuya expansión se desconoce.
 
-**Se han revisado y corregido manualmente todas las monturas cuyos nombres empiezan por A o B. El resto del catálogo todavía no se ha revisado manualmente.**
-
-Las demás monturas pueden contener información incorrecta sobre probabilidades de botín, métodos de obtención, intervalos de farmeo, bloqueos, imágenes y disponibilidad en Tauri WoW.
-
-No todas las monturas incluidas en el catálogo están necesariamente disponibles en Tauri.
-
-Incluso las monturas ya revisadas pueden contener errores.
-
-El catálogo se mejorará continuamente mediante futuras actualizaciones.
-
-Durante la fase alfa no se pueden descartar completamente los errores de software ni la pérdida de datos. Se recomienda realizar copias de seguridad periódicas.
-
-¡Las sugerencias y los informes de errores de la comunidad son muy bienvenidos!
+**Informa de datos incorrectos y duplicados mediante la función integrada o los canales de la comunidad indicados abajo.** Se recomienda hacer copias de seguridad periódicas durante la fase alfa.
 
 ---
 
 ## 📥 Descarga e instalación
 
-### [Descargar Loot Chronicle v0.1.1 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
+### [Descargar Loot Chronicle v0.2.0 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha)
 
-1. Descarga `LootChronicle-v0.1.1-alpha-win-x64.zip` desde la sección Assets.
+1. Descarga `LootChronicle-v0.2.0-alpha-win-x64.zip` desde la sección Assets.
 2. Extrae todo el contenido del archivo ZIP en una carpeta de tu elección.
 3. Ejecuta `LootChronicle.exe`.
 4. Selecciona tu idioma preferido.
-5. Añade tus personajes.
-6. Selecciona tus monturas favoritas.
-7. ¡Empieza a registrar tus intentos de farmeo!
+5. Elige tu expansión y decide si quieres ocultar las monturas de expansiones posteriores.
+6. Añade tus personajes.
+7. Selecciona tus monturas favoritas.
+8. ¡Empieza a registrar tus intentos de farmeo!
 
 No se requiere instalación. El entorno de ejecución de .NET necesario ya está incluido.
 
@@ -170,18 +163,18 @@ Windows SmartScreen puede mostrar una advertencia porque se trata de una aplicac
 
 ---
 
-## 🔎 Análisis antivirus — 0.1.1 Alpha
+## 🔎 VirusTotal — 0.2.0 Alpha
 
-[Ver el informe de VirusTotal de LootChronicle.exe](https://www.virustotal.com/gui/file/c2c34adfe25d5579d11b42a11c0ddbbc2b7c03999397d3a30854b44b5a2df5f6/detection)
+[Ver el informe de VirusTotal de este LootChronicle.exe exacto](https://www.virustotal.com/gui/file/37c0b5a2e28a62b0a0393b65e67a7fd5b5ce325c7fa896240dc4c64ae0a81f12/detection)
 
-Los resultados compartidos el 4 de diciembre de 2026 no mostraron detecciones entre los motores que pudieron analizar el archivo. Seis motores no pudieron procesar el tipo de archivo. El análisis no garantiza la seguridad; el informe enlazado puede cambiar al actualizarse los motores.
+Se ha comprobado que el SHA-256 del EXE coincide con el identificador de archivo del informe. Consulta el enlace para ver los resultados actuales. Un análisis no garantiza la seguridad.
 
-**SHA-256 del EXE:**
+**SHA-256 del EXE dentro del ZIP de la versión:**
 ```text
-C2C34ADFE25D5579D11B42A11C0DDBBC2B7C03999397D3A30854B44B5A2DF5F6
+37C0B5A2E28A62B0A0393B65E67A7FD5B5CE325C7FA896240DC4C64AE0A81F12
 ```
 
-Esta suma corresponde al EXE dentro del ZIP de la versión, no al archivo ZIP. El informe solo se aplica a este archivo exacto; las nuevas compilaciones requieren otro análisis.
+Identifica el EXE, no el archivo ZIP. Cada nueva compilación necesita su propia comprobación.
 
 ---
 
@@ -235,7 +228,7 @@ Sí. Loot Chronicle es gratuito y está previsto que siga siendo gratuito. Las d
 
 ### Funciones previstas
 
-- [ ] Revisión manual completa del catálogo de monturas
+- [ ] Seguir corrigiendo errores y duplicados del catálogo con los comentarios de la comunidad
 - [ ] Colección de mascotas de combate
 - [ ] Colección de juguetes
 - [ ] Seguimiento de objetos legendarios
@@ -282,7 +275,7 @@ Las donaciones son completamente opcionales. No hay funciones exclusivas de pago
 
 ## 🔗 Enlaces útiles
 
-- [Descargar Loot Chronicle](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
+- [Descargar Loot Chronicle](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha)
 - [Todas las versiones publicadas](https://github.com/wroeder1984-sketch/LootChronicle/releases)
 - [🇬🇧 Documentación en inglés](README.md)
 - [🇩🇪 Documentación en alemán](README_DE.md)

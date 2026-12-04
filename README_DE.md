@@ -2,9 +2,9 @@
 
 ### Deine Sammlung. Deine Charaktere. Deine IDs. Alles an einem Ort.
 
-![Version](https://img.shields.io/badge/Version-0.1.1_Alpha-orange)
-![WoW](https://img.shields.io/badge/WoW-Legion_7.3.5-blue)
-![Server](https://img.shields.io/badge/Server-Tauri_WoW-purple)
+![Version](https://img.shields.io/badge/Version-0.2.0_Alpha-orange)
+![WoW](https://img.shields.io/badge/Erweiterungen-Classic_bis_Legion-blue)
+![Servers](https://img.shields.io/badge/Server-Mehrere_Privatserver-purple)
 ![Plattform](https://img.shields.io/badge/Plattform-Windows_x64-blue)
 ![Preis](https://img.shields.io/badge/Preis-Kostenlos-green)
 
@@ -12,16 +12,20 @@
 
 ---
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Loot_Chronicle_0.1.1-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Loot_Chronicle_0.2.0-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha)
 
 **Kostenlos · Portabel · Keine Installation erforderlich**
 
 ---
 
-## 📝 Neu in 0.1.1 Alpha
+## 📝 Neu in 0.2.0 Alpha
 
-- **Katalog:** Alle Mounts mit **A und B** überarbeitet; der restliche Katalog ist noch unbearbeitet.
-- **Fehler behoben:** Aus dem Katalog gelöschte Mounts werden im Programm nicht mehr angezeigt.
+- **Katalog von A bis Z überarbeitet:** Erweiterungszuordnungen, Bezugsquellen und Farming-Angaben im gesamten Mount-Katalog überarbeitet.
+- **Erweiterung beim Start auswählen:** Classic, The Burning Crusade, WotLK, Cataclysm, MoP, WoD oder Legion auswählen und auf Wunsch Mounts späterer Erweiterungen ausblenden. Praktisch für Server mit einem früheren Erweiterungsstand.
+- **Später änderbar:** Auswahl und Begrenzung lassen sich in den Einstellungen ändern. Sammlungsfortschritt, Favoriten und Farmversuche bleiben erhalten.
+- **Sprache direkt auswählen:** Deutsch, Englisch und Spanisch stehen bereits im Startdialog zur Verfügung.
+
+**Bitte meldet Fehler und doppelte Einträge. Trotz der Überarbeitung können weiterhin Katalogfehler, Duplikate sowie falsche Quellen- oder Verfügbarkeitsangaben enthalten sein.**
 
 [Vollständiges Änderungsprotokoll und frühere Versionen](CHANGELOG.md)
 
@@ -122,37 +126,26 @@ Passe Farben, Farbschemata und Schriftgrößen an deine persönlichen Vorlieben 
 
 ## ⚠️ Öffentliche Alpha – Bitte lesen
 
-Loot Chronicle befindet sich derzeit in seiner ersten öffentlichen Alpha-Entwicklungsphase.
+Loot Chronicle befindet sich weiterhin in der öffentlichen Alpha. Der Mount-Katalog wurde inzwischen von A bis Z überarbeitet. **Fehler, Duplikate und ungenaue Angaben können trotzdem enthalten sein**, etwa bei Dropchancen, Bezugsquellen, Erweiterungen, Farming-Intervallen, IDs, Bildern und Verfügbarkeit.
 
-Der Mount-Katalog enthält bereits Einträge von A bis Z.
+Der Katalog umfasst Classic bis Legion. Über die Erweiterungsauswahl lassen sich spätere Mounts für Privatserver mit unterschiedlichem Erweiterungsstand ausblenden. Verfügbarkeit, eigene Server-Mounts und Bezugsquellen können je nach Server abweichen und müssen separat geprüft werden. Bei aktivierter Erweiterungsbegrenzung werden Einträge mit unbekannter Erweiterung ausgeblendet.
 
-**Alle Mounts mit den Anfangsbuchstaben A und B wurden manuell überprüft und überarbeitet. Der restliche Katalog ist noch unbearbeitet.**
-
-Bei den übrigen Mounts können Informationen zu Dropchancen, Bezugsquellen, Farm-Intervallen, IDs, Bildern und der Verfügbarkeit auf Tauri WoW noch fehlerhaft sein.
-
-Nicht alle im Katalog enthaltenen Mounts sind zwangsläufig auf Tauri erhältlich.
-
-Auch bereits überprüfte Einträge können noch Fehler enthalten.
-
-Der Katalog wird durch zukünftige Updates kontinuierlich verbessert.
-
-Programmfehler und Datenverluste können während der Alpha-Phase nicht vollständig ausgeschlossen werden. Regelmäßige Datensicherungen werden ausdrücklich empfohlen.
-
-Feedback aus der Community ist herzlich willkommen!
+**Bitte meldet falsche Angaben und doppelte Einträge über die integrierte Meldefunktion oder die unten genannten Community-Kanäle.** Regelmäßige Datensicherungen werden während der Alpha empfohlen.
 
 ---
 
 ## 📥 Download und Installation
 
-### [Loot Chronicle v0.1.1 Alpha herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
+### [Loot Chronicle v0.2.0 Alpha herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha)
 
-1. Lade `LootChronicle-v0.1.1-alpha-win-x64.zip` unter Assets herunter.
+1. Lade `LootChronicle-v0.2.0-alpha-win-x64.zip` unter Assets herunter.
 2. Entpacke die ZIP-Datei vollständig in einen Ordner deiner Wahl.
 3. Starte `LootChronicle.exe`.
 4. Wähle deine bevorzugte Sprache.
-5. Lege deine Charaktere an.
-6. Wähle deine Lieblingsmounts aus.
-7. Beginne mit der Erfassung deiner Farmversuche!
+5. Wähle deine Erweiterung und entscheide, ob Mounts späterer Erweiterungen ausgeblendet werden sollen.
+6. Lege deine Charaktere an.
+7. Wähle deine Lieblingsmounts aus.
+8. Beginne mit der Erfassung deiner Farmversuche!
 
 Eine Installation ist nicht erforderlich. Die benötigte .NET-Laufzeit ist bereits enthalten.
 
@@ -170,18 +163,18 @@ Windows SmartScreen kann eine Warnung anzeigen, da es sich um eine neue, nicht d
 
 ---
 
-## 🔎 Virenscan — 0.1.1 Alpha
+## 🔎 VirusTotal — 0.2.0 Alpha
 
-[VirusTotal-Bericht für LootChronicle.exe ansehen](https://www.virustotal.com/gui/file/c2c34adfe25d5579d11b42a11c0ddbbc2b7c03999397d3a30854b44b5a2df5f6/detection)
+[VirusTotal-Bericht für genau diese LootChronicle.exe öffnen](https://www.virustotal.com/gui/file/37c0b5a2e28a62b0a0393b65e67a7fd5b5ce325c7fa896240dc4c64ae0a81f12/detection)
 
-Die am 4. Dezember 2026 übermittelten Scanergebnisse enthielten keine Erkennungen durch die Engines, die die Datei prüfen konnten. Sechs Engines konnten den Dateityp nicht verarbeiten. Ein Scan ist keine Sicherheitsgarantie; der verlinkte Bericht kann sich durch aktualisierte Scanner ändern.
+Die SHA256-Prüfsumme der EXE wurde mit der Dateikennung dieses Berichts abgeglichen. Die aktuellen Erkennungsergebnisse stehen im verlinkten Bericht. Ein Virenscan ist keine Sicherheitsgarantie.
 
-**SHA-256 der EXE:**
+**SHA256 der EXE innerhalb der Release-ZIP:**
 ```text
-C2C34ADFE25D5579D11B42A11C0DDBBC2B7C03999397D3A30854B44B5A2DF5F6
+37C0B5A2E28A62B0A0393B65E67A7FD5B5CE325C7FA896240DC4C64AE0A81F12
 ```
 
-Diese Prüfsumme gehört zur EXE innerhalb der Release-ZIP, nicht zum ZIP-Archiv. Der Bericht gilt für genau diese Datei; neue Builds müssen separat geprüft werden.
+Diese Prüfsumme gehört zur EXE, nicht zum ZIP-Archiv. Jeder neue Build benötigt eine eigene Prüfung.
 
 ---
 
@@ -235,7 +228,7 @@ Ja. Loot Chronicle ist kostenlos und soll auch in Zukunft kostenlos bleiben. Spe
 
 ### Geplante Funktionen
 
-- [ ] Vollständige manuelle Überarbeitung des Mount-Katalogs
+- [ ] Weitere Katalogfehler und Duplikate mithilfe des Community-Feedbacks korrigieren
 - [ ] Kampfhaustier-Sammlung
 - [ ] Spielzeug-Sammlung
 - [ ] Verwaltung legendärer Gegenstände
@@ -282,7 +275,7 @@ Spenden sind selbstverständlich freiwillig. Es gibt keine Funktionen, die nur g
 
 ## 🔗 Nützliche Links
 
-- [Loot Chronicle herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.1.1-alpha)
+- [Loot Chronicle herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha)
 - [Alle veröffentlichten Versionen](https://github.com/wroeder1984-sketch/LootChronicle/releases)
 - [🇬🇧 Englische Dokumentation](README.md)
 - [🇪🇸 Spanische Dokumentation](README_ES.md)
