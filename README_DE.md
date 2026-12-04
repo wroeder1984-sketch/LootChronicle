@@ -170,6 +170,21 @@ Windows SmartScreen kann eine Warnung anzeigen, da es sich um eine neue, nicht d
 
 ---
 
+## 🔎 Virenscan — 0.1.1 Alpha
+
+[VirusTotal-Bericht für LootChronicle.exe ansehen](https://www.virustotal.com/gui/file/c2c34adfe25d5579d11b42a11c0ddbbc2b7c03999397d3a30854b44b5a2df5f6/detection)
+
+Die am 4. Dezember 2026 übermittelten Scanergebnisse enthielten keine Erkennungen durch die Engines, die die Datei prüfen konnten. Sechs Engines konnten den Dateityp nicht verarbeiten. Ein Scan ist keine Sicherheitsgarantie; der verlinkte Bericht kann sich durch aktualisierte Scanner ändern.
+
+**SHA-256 der EXE:**
+```text
+C2C34ADFE25D5579D11B42A11C0DDBBC2B7C03999397D3A30854B44B5A2DF5F6
+```
+
+Diese Prüfsumme gehört zur EXE innerhalb der Release-ZIP, nicht zum ZIP-Archiv. Der Bericht gilt für genau diese Datei; neue Builds müssen separat geprüft werden.
+
+---
+
 ## ❓ Häufig gestellte Fragen
 
 ### Ist Loot Chronicle ein World-of-Warcraft-Addon?
