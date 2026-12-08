@@ -2,6 +2,63 @@
 
 Changes are listed by release, newest first. Each release includes English, German and Spanish notes.
 
+## [0.5.0 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.0-alpha) — 2026-12-08
+
+### English
+
+- Redesigned the farming overview with expandable character sections.
+- Shared mount farming targets across characters; individual completion checkboxes for daily/weekly attempts.
+- Added “+1” and undo actions for unlimited farming attempts.
+- Separated completing an attempt from marking an item as obtained.
+- Added a dedicated Legendaries tab with character assignments and character-specific component ownership.
+- Added initial legendary targets: Thunderfury, Sulfuras, Warglaives of Azzinoth and Thori’dal.
+- Added guided setup for expansion, characters and mount targets.
+- Simplified the mount view and catalog editor; omitted obsolete descriptive fields from saved/exported catalogs.
+- Removed patch-number and Tauri-verification requirements from catalog import/export.
+- Extended backup coverage to legendary selections, character-specific component ownership and setup state.
+- Added a version introduction with German, English and Spanish language buttons.
+- Removed the Toys tab; replaced the reputation tab with Legendaries.
+- Updated the application icon and version information.
+
+Known limitations: public alpha; catalog errors and duplicates may remain. Server-specific data require separate verification. Legendary tracking covers drops/components, not complete crafting or quest progress. Pets, cloud sync and mobile apps are not included.
+
+### Deutsch
+
+- Farmingübersicht mit aufklappbaren Charakterbereichen neu gestaltet.
+- Gemeinsame Mount-Farmziele für alle Charaktere und einzelne Haken für tägliche/wöchentliche Versuche ergänzt.
+- „+1“ und Rückgängig für unbegrenzte Farmversuche ergänzt.
+- Erledigte Versuche und tatsächlich erhaltene Gegenstände getrennt.
+- Eigenen Legendary-Tab mit Charakterzuordnung und pro Charakter gespeichertem Komponentenbesitz ergänzt.
+- Erste Legendary-Ziele aufgenommen: Thunderfury, Sulfuras, Kriegsgleven von Azzinoth und Thori’dal.
+- Geführte Einrichtung für Erweiterung, Charaktere und Mount-Farmziele ergänzt.
+- Mount-Ansicht und Katalogeditor vereinfacht; überflüssige Beschreibungseigenschaften beim Speichern/Exportieren entfernt.
+- Patchnummer und Tauri-Freigabe als Import-/Exportvoraussetzung entfernt.
+- Backups um Legendary-Auswahl, charakterbezogenen Komponentenbesitz und Einrichtungsstatus erweitert.
+- Versionshinweis mit Sprachbuttons für Deutsch, Englisch und Spanisch ergänzt.
+- Spielzeuge-Tab entfernt; Ruffraktionen durch Legendaries ersetzt.
+- Anwendungssymbol und Versionsangaben aktualisiert.
+
+Bekannte Einschränkungen: öffentliche Alpha; Katalogfehler und Duplikate sind weiterhin möglich. Serverspezifische Angaben müssen separat geprüft werden. Legendary-Tracking erfasst Drops/Komponenten, keine vollständigen Herstellungs- oder Questfortschritte. Pets, Cloud-Synchronisierung und mobile Apps sind noch nicht enthalten.
+
+### Español
+
+- Nueva vista de farmeo con secciones desplegables por personaje.
+- Objetivos de monturas compartidos entre personajes y casillas individuales para intentos diarios/semanales.
+- Acciones “+1” y deshacer para intentos ilimitados.
+- Separación entre completar un intento y marcar un objeto como obtenido.
+- Nueva pestaña de legendarios con asignación de personaje y componentes obtenidos guardados por personaje.
+- Objetivos iniciales: Thunderfury, Sulfuras, Gujas de guerra de Azzinoth y Thori’dal.
+- Configuración guiada de expansión, personajes y objetivos de monturas.
+- Vista de monturas y editor simplificados; campos descriptivos obsoletos omitidos al guardar/exportar.
+- Eliminados los requisitos de número de parche y verificación de Tauri para importar/exportar.
+- Copias de seguridad ampliadas para incluir selecciones de legendarios, componentes por personaje y estado de configuración.
+- Aviso de versión con botones de idioma alemán, inglés y español.
+- Eliminada la pestaña de juguetes; reputaciones sustituida por legendarios.
+- Icono de aplicación y datos de versión actualizados.
+
+Limitaciones: alfa pública; todavía puede haber errores y duplicados. Los datos específicos de cada servidor requieren verificación. El seguimiento de legendarios cubre drops/componentes, no todos los materiales o misiones. Mascotas, sincronización en la nube y aplicaciones móviles todavía no están incluidos.
+
+
 ## [0.2.0 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha) — 2026-12-04
 
 ### English

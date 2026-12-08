@@ -1,301 +1,132 @@
 # ⚔️ Loot Chronicle
 
-### Deine Sammlung. Deine Charaktere. Deine IDs. Alles an einem Ort.
+**Deine Sammlung. Deine Charaktere. Deine Farming-Checkliste.**
 
-![Version](https://img.shields.io/badge/Version-0.2.0_Alpha-orange)
-![WoW](https://img.shields.io/badge/Erweiterungen-Classic_bis_Legion-blue)
-![Servers](https://img.shields.io/badge/Server-Mehrere_Privatserver-purple)
-![Plattform](https://img.shields.io/badge/Plattform-Windows_x64-blue)
-![Preis](https://img.shields.io/badge/Preis-Kostenlos-green)
+![Version](https://img.shields.io/badge/Version-0.5.0_Alpha-orange)
+![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
+![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
+![Price](https://img.shields.io/badge/Price-Free-green)
 
-**🌐 Sprache:** [🇬🇧 English](README.md) | 🇩🇪 Deutsch | [🇪🇸 Español](README_ES.md)
+Kostenlose Windows-Anwendung zur manuellen Verwaltung von WoW-Mounts, Farmversuchen und Legendary-Drops über mehrere Charaktere.
 
----
+**[0.5.0 Alpha herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.0-alpha)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Loot_Chronicle_0.2.0-2ea44f?style=for-the-badge)](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha)
+[English](README.md) | Deutsch | [Español](README_ES.md)
 
-**Kostenlos · Portabel · Keine Installation erforderlich**
+## Neu in 0.5.0 Alpha
 
----
+- Neue Farmingübersicht mit aufklappbaren Charakterbereichen.
+- Gemeinsame Mount-Farmziele automatisch bei deinen Charakteren.
+- Haken für tägliche/wöchentliche Versuche und „+1“ für unbegrenzte Versuche.
+- Versehentlich eingetragene Versuche rückgängig machen.
+- Eigener Legendary-Tab mit Charakterzuordnung.
+- Erhaltene Legendary-Drops und Komponenten pro Charakter gespeichert.
+- Geführte Einrichtung und mehrsprachige Einführung mit Sprachbuttons.
+- Vereinfachter Mount-Katalog und Katalogeditor.
+- Erweiterte Backups und neues Anwendungssymbol.
 
-## 📝 Neu in 0.2.0 Alpha
+## Farming und Legendary-Tracking
 
-- **Katalog von A bis Z überarbeitet:** Erweiterungszuordnungen, Bezugsquellen und Farming-Angaben im gesamten Mount-Katalog überarbeitet.
-- **Erweiterung beim Start auswählen:** Classic, The Burning Crusade, WotLK, Cataclysm, MoP, WoD oder Legion auswählen und auf Wunsch Mounts späterer Erweiterungen ausblenden. Praktisch für Server mit einem früheren Erweiterungsstand.
-- **Später änderbar:** Auswahl und Begrenzung lassen sich in den Einstellungen ändern. Sammlungsfortschritt, Favoriten und Farmversuche bleiben erhalten.
-- **Sprache direkt auswählen:** Deutsch, Englisch und Spanisch stehen bereits im Startdialog zur Verfügung.
+Klappe einen Charakter auf, sieh deine Ziele und hake erledigte Versuche ab. Den tatsächlichen Fund markierst du getrennt über „Erhalten“.
 
-**Bitte meldet Fehler und doppelte Einträge. Trotz der Überarbeitung können weiterhin Katalogfehler, Duplikate sowie falsche Quellen- oder Verfügbarkeitsangaben enthalten sein.**
+Wähle für jedes Legendary den Charakter, mit dem du es farmst. Zum Start enthalten: Thunderfury, Sulfuras, Kriegsgleven von Azzinoth und Thori’dal. Einzelne Fesseln und Waffen-Drops werden separat erfasst.
 
-[Vollständiges Änderungsprotokoll und frühere Versionen](CHANGELOG.md)
+Das Tracking umfasst Drops und Komponenten, keine vollständigen Herstellungsmaterialien, Questreihen oder Transmog-Freischaltungen.
 
----
+## Mount-Sammlung
 
-## ⚔️ Schluss mit dem Farming-Chaos!
+Durchsuche den Katalog, markiere bereits erhaltene Mounts und wähle mit dem Stern deine gemeinsamen Farmziele aus. Wähle eine Erweiterung von Classic bis Legion und blende auf Wunsch spätere Inhalte aus.
 
-Kennst du das auch? Du farmst regelmäßig mit mehreren Charakteren und verlierst irgendwann den Überblick?
+## Screenshots — 0.5.0 Alpha
 
-- War ich mit meinem Twink diese Woche schon bei Malygos?
-- Ist die Karazhan-ID meines Dämonenjägers noch frei?
-- Mit welchen Charakteren kann ich noch Unbesiegbar farmen?
-- Welche Mounts habe ich in dieser ID bereits gefarmt?
-- Habe ich heute schon alle täglichen Farmversuche erledigt?
-- Wie viele erfolglose Farmversuche habe ich bereits hinter mir?
-- Und zukünftig: Mit welchen Charakteren habe ich bereits die linke oder rechte Hälfte der Fesseln des Windsuchers für Donnerzorn gefarmt?
+### Farmingübersicht
 
-**Genau dafür wurde Loot Chronicle entwickelt!**
+![Farmingübersicht](screenshots/farming-overview-0.5.png)
 
-Keine unübersichtlichen Excel-Tabellen, keine handgeschriebenen Notizen und kein ständiges Einloggen auf verschiedenen Charakteren, nur um deren IDs zu überprüfen.
+### Legendary-Tracking
 
-Loot Chronicle vereint deine Sammlung, deine Charaktere, deine Farmversuche und deine IDs in einer zentralen Anwendung.
+![Legendary-Tracking](screenshots/legendaries-0.5.png)
 
-Konzentriere dich auf das Spielen und Sammeln – Loot Chronicle kümmert sich um die Übersicht.
+### Mount-Katalog
 
----
+![Mount-Katalog](screenshots/mount-catalog-0.5.png)
 
-## 📸 Screenshots
+## Erste Schritte
 
-### Farming- und ID-Verwaltung
+1. **v0.5.0-alpha.zip** unter den Assets des Releases herunterladen.
+2. Das vollständige Archiv entpacken.
+3. Den enthaltenen Ordner **v0.5.0-alpha** öffnen und **LootChronicle.exe** starten.
+4. Sprache und Erweiterung auswählen.
+5. Charaktere anlegen und Mount-Farmziele auswählen.
+6. Legendary-Ziele dem gewünschten Charakter zuordnen.
+7. Unter Farming erledigte Versuche eintragen.
 
-![Farming-Liste](screenshots/farming-list.png)
+Eine Installation ist nicht erforderlich. Die .NET-Laufzeit ist enthalten. Das vollständige Archiv entpacken, damit die Schriftlizenz erhalten bleibt.
 
-Behalte deine Farmversuche mit mehreren Charakteren im Überblick. Sieh sofort, welche Charaktere verfügbar sind, welche bereits eine ID haben und wann der nächste Reset stattfindet.
+Die Veröffentlichung ist eine Windows-x64-Anwendung auf Basis von .NET 10/WPF.
 
-### Mount-Sammlung
+## Weitere Funktionen
 
-<!-- ![Mount-Sammlung](screenshots/mount-collection.png) -->
+- Automatisches Speichern.
+- Manuelle und automatische Backups mit Wiederherstellung.
+- Farmingstatistiken und Wahrscheinlichkeitsberechnungen.
+- Einstellbare Reset-Zeiten.
+- Themes und Schriftgrößeneinstellungen.
+- Update-Prüfung.
+- Oberfläche auf Deutsch, Englisch und Spanisch.
+- Kernfunktionen offline nutzbar.
 
-Durchstöbere Reittiere von Classic bis Legion, entdecke ihre Bezugsquellen und verwalte deine persönliche Sammlung.
+## Manuelle Erfassung und persönliche Daten
 
-### Charakterverwaltung
+Loot Chronicle ist eine eigenständige Anwendung und kein Ingame-Addon. Das Programm liest weder Spielfortschritt noch Instanzsperren automatisch aus, automatisiert kein Gameplay und benötigt keine WoW-Zugangsdaten.
 
-![Charakterverwaltung](screenshots/characters.png)
+Sperrinformationen werden anhand deiner Einträge, der Katalogdaten und der eingestellten Reset-Zeiten berechnet. Die Kernfunktionen arbeiten offline; Update-Prüfung und externe Links benötigen eine Internetverbindung.
 
-Verwalte deinen Hauptcharakter und sämtliche Twinks an einem Ort.
-
-### Individuelles Erscheinungsbild
-
-![Einstellungen](screenshots/settings.png)
-
-Passe Farben, Farbschemata und Schriftgrößen an deine persönlichen Vorlieben an.
-
----
-
-## ✨ Funktionen
-
-### 🗓️ Farming- und ID-Verwaltung
-
-- Persönliche Farming-Liste
-- Verwaltung mehrerer Charaktere
-- Charakterspezifische Farmversuche
-- Tägliche und wöchentliche IDs
-- Übersicht verfügbarer und gesperrter Charaktere
-- Countdown bis zum nächsten Reset
-- Einstellbare Reset-Zeiten
-- Statistiken über Farmversuche
-- Berechnung von Drop-Wahrscheinlichkeiten
-- Rückgängigmachen versehentlich eingetragener Farmversuche
-
-### 🐉 Mount-Sammlung
-
-- Umfangreicher Mount-Katalog von Classic bis Legion
-- Mount-Bilder und detaillierte Informationen
-- Verwaltung des Sammlungsfortschritts
-- Favoritenverwaltung
-- Dropchancen und Bezugsquellen
-- Informationen zu Bossen, Raids, Instanzen und Gebieten
-- Filter nach Erweiterung, Fraktion und Herkunft
-- Suchfunktion
-- Ausblenden und Wiederherstellen unerwünschter Mounts
-- Integrierte Meldefunktion für fehlerhafte Daten
-
-### ⚙️ Programmfunktionen
-
-- Automatische Speicherung
-- Manuelle und automatische Datensicherungen
-- Wiederherstellung von Datensicherungen
-- Individuell einstellbare Farben und Schriftgrößen
-- Automatische und manuelle Update-Prüfung
-- Deutsch, Englisch und Spanisch
-- Kernfunktionen auch offline nutzbar
-- Keine Registrierung erforderlich
-- Kein Abonnement
-- Keine kostenpflichtigen Premium-Funktionen
-
----
-
-## ⚠️ Öffentliche Alpha – Bitte lesen
-
-Loot Chronicle befindet sich weiterhin in der öffentlichen Alpha. Der Mount-Katalog wurde inzwischen von A bis Z überarbeitet. **Fehler, Duplikate und ungenaue Angaben können trotzdem enthalten sein**, etwa bei Dropchancen, Bezugsquellen, Erweiterungen, Farming-Intervallen, IDs, Bildern und Verfügbarkeit.
-
-Der Katalog umfasst Classic bis Legion. Über die Erweiterungsauswahl lassen sich spätere Mounts für Privatserver mit unterschiedlichem Erweiterungsstand ausblenden. Verfügbarkeit, eigene Server-Mounts und Bezugsquellen können je nach Server abweichen und müssen separat geprüft werden. Bei aktivierter Erweiterungsbegrenzung werden Einträge mit unbekannter Erweiterung ausgeblendet.
-
-**Bitte meldet falsche Angaben und doppelte Einträge über die integrierte Meldefunktion oder die unten genannten Community-Kanäle.** Regelmäßige Datensicherungen werden während der Alpha empfohlen.
-
----
-
-## 📥 Download und Installation
-
-### [Loot Chronicle v0.2.0 Alpha herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha)
-
-1. Lade `LootChronicle-v0.2.0-alpha-win-x64.zip` unter Assets herunter.
-2. Entpacke die ZIP-Datei vollständig in einen Ordner deiner Wahl.
-3. Starte `LootChronicle.exe`.
-4. Wähle deine bevorzugte Sprache.
-5. Wähle deine Erweiterung und entscheide, ob Mounts späterer Erweiterungen ausgeblendet werden sollen.
-6. Lege deine Charaktere an.
-7. Wähle deine Lieblingsmounts aus.
-8. Beginne mit der Erfassung deiner Farmversuche!
-
-Eine Installation ist nicht erforderlich. Die benötigte .NET-Laufzeit ist bereits enthalten.
-
-### Systemanforderungen
-
-| Anforderung | Details |
-|---|---|
-| Betriebssystem | Windows 11 oder kompatibles Windows 10 |
-| Architektur | 64 Bit |
-| Framework | .NET 10 / WPF |
-| Internetverbindung | Für Kernfunktionen optional |
-| WoW-Zugangsdaten | Nicht erforderlich |
-
-Windows SmartScreen kann eine Warnung anzeigen, da es sich um eine neue, nicht digital signierte Anwendung handelt.
-
----
-
-## 🔎 VirusTotal — 0.2.0 Alpha
-
-[VirusTotal-Bericht für genau diese LootChronicle.exe öffnen](https://www.virustotal.com/gui/file/37c0b5a2e28a62b0a0393b65e67a7fd5b5ce325c7fa896240dc4c64ae0a81f12/detection)
-
-Die SHA256-Prüfsumme der EXE wurde mit der Dateikennung dieses Berichts abgeglichen. Die aktuellen Erkennungsergebnisse stehen im verlinkten Bericht. Ein Virenscan ist keine Sicherheitsgarantie.
-
-**SHA256 der EXE innerhalb der Release-ZIP:**
-```text
-37C0B5A2E28A62B0A0393B65E67A7FD5B5CE325C7FA896240DC4C64AE0A81F12
-```
-
-Diese Prüfsumme gehört zur EXE, nicht zum ZIP-Archiv. Jeder neue Build benötigt eine eigene Prüfung.
-
----
-
-## ❓ Häufig gestellte Fragen
-
-### Ist Loot Chronicle ein World-of-Warcraft-Addon?
-
-Nein. Loot Chronicle ist eine eigenständige Windows-Anwendung.
-
-### Liest Loot Chronicle meine IDs automatisch aus?
-
-Nein. Farmversuche und Sammlungsfortschritte werden manuell erfasst. Loot Chronicle berechnet und zeigt die IDs anhand deiner eingetragenen Farmversuche, der Katalogdaten und der eingestellten Reset-Zeiten an.
-
-### Muss ich meine WoW-Zugangsdaten eingeben?
-
-Nein. Loot Chronicle benötigt keine Zugangsdaten zu deinem World-of-Warcraft-Konto.
-
-### Kann ich Loot Chronicle offline verwenden?
-
-Ja. Die grundlegenden Sammlungs- und Farming-Funktionen sind offline verfügbar. Für Update-Prüfungen und externe Links wird eine Internetverbindung benötigt.
-
-### Wo werden meine persönlichen Daten gespeichert?
-
-Deine persönlichen Daten werden lokal gespeichert unter:
+Vor einem Update bitte ein Backup erstellen. Deine Benutzerdaten liegen getrennt von der Programmdatei lokal unter:
 
 `%LOCALAPPDATA%\LootChronicle`
 
-### Verliere ich meine Sammlung bei einem Update?
+## VirusTotal und geprüfte Hashwerte — 0.5.0 Alpha
 
-Deine persönlichen Daten werden getrennt von der Programmdatei gespeichert und sollten bei Updates erhalten bleiben. Eine Datensicherung vor jedem Update wird empfohlen.
+[Bericht öffnen](https://www.virustotal.com/gui/file/9b8a9aee78b780a4875b1cfe38c5acfc29ab5dd7f13bfba3734f462095f1bc41/detection)
 
-### Ist Loot Chronicle kostenlos?
+**LootChronicle.exe SHA-256:**
 
-Ja. Loot Chronicle ist kostenlos und soll auch in Zukunft kostenlos bleiben. Spenden sind vollkommen freiwillig.
+`9b8a9aee78b780a4875b1cfe38c5acfc29ab5dd7f13bfba3734f462095f1bc41`
 
----
+**v0.5.0-alpha.zip SHA-256:**
 
-## 🗺️ Entwicklungsplanung
+`85b02b44715082c575422f8cb96e3da615af6c6235ae16a758efe24e21ec0304`
 
-### Bereits verfügbar
+Die EXE im Release-ZIP wurde geprüft und stimmt mit der Dateikennung des Berichts überein. Aktuelle Erkennungsergebnisse stehen im Bericht; ein Scan ist keine Sicherheitsgarantie. Jeder neue Build benötigt eine neue Prüfung.
 
-- [x] Mount-Sammlung
-- [x] Persönliche Farming-Liste
-- [x] Charakterverwaltung
-- [x] Tägliche und wöchentliche ID-Verwaltung
-- [x] Farming-Statistiken
-- [x] Berechnung von Drop-Wahrscheinlichkeiten
-- [x] Datensicherung und Wiederherstellung
-- [x] Update-Benachrichtigungen
-- [x] Deutsch, Englisch und Spanisch
+## Öffentliche Alpha
 
-### Geplante Funktionen
+Katalogfehler, Duplikate und falsche Farmingangaben sind weiterhin möglich. Bitte meldet falsche Einträge über das Programm oder die Community-Kanäle.
 
-- [ ] Weitere Katalogfehler und Duplikate mithilfe des Community-Feedbacks korrigieren
-- [ ] Kampfhaustier-Sammlung
-- [ ] Spielzeug-Sammlung
-- [ ] Verwaltung legendärer Gegenstände
-- [ ] Charakterspezifisches Farming legendärer Gegenstände
-- [ ] Verwaltung legendärer Komponenten
-- [ ] Donnerzorn-Farming-Verwaltung
-- [ ] Erweiterte Farming- und ID-Verwaltung
-- [ ] Weitere Statistiken
-- [ ] Verbesserungen der Benutzeroberfläche
+Der Erweiterungsfilter prüft nicht die Verfügbarkeit, Dropchancen oder Reset-Regeln jedes Privatservers.
 
-Die Entwicklungsplanung kann sich durch den Entwicklungsfortschritt und das Feedback der Community verändern.
+## Geplante Updates — noch nicht in 0.5.0 enthalten
 
----
+- Begleitende Apps für Android und iPhone.
+- Optionale Synchronisierung zwischen PC und Handy über Azure.
+- Weiterhin lokale PC-Nutzung ohne Cloud-Konto.
+- Weitere Legendary-Ziele und Verbesserungen am Komponenten-Tracking.
+- Farmbare Pets aus Raids und Dungeons.
+- Weitere Verbesserungen an Oberfläche und Katalog.
 
-## 💬 Feedback und Community
+Veröffentlichungstermine stehen noch nicht fest. Pets, Handy-Apps und Synchronisierung sind noch nicht enthalten. Spielzeuge gehören nicht zur aktuellen Roadmap.
 
-Loot Chronicle ist ein unabhängiges Hobbyprojekt eines leidenschaftlichen World-of-Warcraft-Spielers und Sammlers.
+## Feedback und Unterstützung
 
-Dein Feedback hilft dabei, die Zukunft der Anwendung mitzugestalten.
+[Zum Discord](https://discord.gg/ZBUZF6MrjV), [Fehler melden](https://github.com/wroeder1984-sketch/LootChronicle/issues) oder per E-Mail an **lootchronicle@gmail.com**.
 
-Du hast eine falsche Dropchance, ein nicht verfügbares Mount, eine fehlerhafte ID oder einen Programmfehler entdeckt?
+Loot Chronicle ist kostenlos. Spenden sind freiwillig und schalten keine zusätzlichen Funktionen frei.
 
-Nutze die integrierte Meldefunktion oder kontaktiere mich direkt.
+[Ko-fi](https://ko-fi.com/lootchronicle) · [PayPal](https://paypal.me/lootchronicle)
 
-**📧 lootchronicle@gmail.com**
+## Hinweise
 
-Auch Wünsche für neue Funktionen und Verbesserungsvorschläge sind jederzeit willkommen!
+Unabhängiges Fanprojekt ohne Verbindung zu oder Unterstützung durch Blizzard Entertainment oder einen Privatserver-Betreiber.
 
----
-
-## ❤️ Unterstütze Loot Chronicle
-
-Loot Chronicle ist kostenlos und soll auch in Zukunft kostenlos bleiben.
-
-Wenn dir die Anwendung gefällt und du die weitere Entwicklung unterstützen möchtest, freue ich mich über freiwillige Spenden.
-
-[![Ko-fi](https://img.shields.io/badge/Unterstützen-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/lootchronicle)
-
-[![PayPal](https://img.shields.io/badge/Unterstützen-PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/lootchronicle)
-
-Spenden sind selbstverständlich freiwillig. Es gibt keine Funktionen, die nur gegen Bezahlung verfügbar sind.
-
----
-
-## 🔗 Nützliche Links
-
-- [Loot Chronicle herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.2.0-alpha)
-- [Alle veröffentlichten Versionen](https://github.com/wroeder1984-sketch/LootChronicle/releases)
-- [🇬🇧 Englische Dokumentation](README.md)
-- [🇪🇸 Spanische Dokumentation](README_ES.md)
-
----
-
-## ⚖️ Rechtliche Hinweise
-
-Loot Chronicle ist ein unabhängiges Fanprojekt und steht in keiner Verbindung zu Blizzard Entertainment oder Tauri WoW. Es wird von diesen weder unterstützt noch gesponsert.
-
-World of Warcraft sowie zugehörige Marken, Grafiken und Spielinhalte gehören ihren jeweiligen Rechteinhabern.
-
-Die Schriftart Cinzel wird unter der SIL Open Font License bereitgestellt. Die entsprechende Lizenzdatei ist im Download enthalten.
-
----
-
-# ⚔️ LOOT CHRONICLE
-
-**Deine Sammlung. Deine Charaktere. Deine IDs. Alles an einem Ort.**
-
-*Von einem Sammler für Sammler entwickelt.*
-
-**Viel Spaß beim Sammeln und viel Glück bei euren Drops!**
+World-of-Warcraft-Marken und Spielgrafiken gehören ihren jeweiligen Rechteinhabern. Die enthaltene Schrift Cinzel steht unter der SIL Open Font License; die Lizenz wird mitgeliefert.
