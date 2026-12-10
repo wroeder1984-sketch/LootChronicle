@@ -1,0 +1,2 @@
+3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940  LootChronicle.exe
+050128df9fc4d68fca23edd399434f22c25adf20d1589bb28e96d8eba3458bd0  v0.5.1-alpha.zip

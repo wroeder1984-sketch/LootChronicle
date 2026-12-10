@@ -2,6 +2,47 @@
 
 Changes are listed by release, newest first. Each release includes English, German and Spanish notes.
 
+## [0.5.1 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.1-alpha)
+
+### English
+
+- Enter and correct previous farming attempts per character and target.
+- Previous attempts are included in totals and cumulative probability statistics, without creating current lockouts or counting as today's runs.
+- Added 23 mounts and updated 39 existing entries to cover 60 Tauri Shop offers as 62 individual mounts. The catalog now contains 626 entries.
+- Added 62 mount images and checked German, English and Spanish names. Tauri Shop availability is marked as server-specific.
+- Added missing boss and instance information for Armored Razzashi Raptor, Drake of the North Wind, Drake of the South Wind, Experiment 12-B, Blue Drake and Astral Cloud Serpent.
+- Vitreous Stone Drake remains repeatable for normal-difficulty runs.
+- Custom image paths work for mounts without a mount-journal ID.
+- Set the main-window/taskbar icon; aligned catalog-editor Release settings with the self-contained main application.
+
+Public alpha: catalog errors, duplicates and differences between private-server rules may remain. The expansion filter does not verify each server's availability, drop rates or reset rules. Tauri Shop availability applies to Tauri.
+
+### Deutsch
+
+- Frühere Farmversuche je Charakter und Ziel nachtragen und korrigieren.
+- Frühere Versuche fließen in Gesamtzahlen und kumulierte Wahrscheinlichkeiten ein. Sie erzeugen keine aktuellen Sperren und zählen nicht als heutige Runs.
+- 23 neue Mounts und 39 vorhandene Einträge ergänzt: 60 Tauri-Shop-Angebote werden durch 62 einzelne Mounts abgedeckt. Der Katalog enthält jetzt 626 Einträge.
+- 62 Mount-Bilder ergänzt sowie deutsche, englische und spanische Namen geprüft. Tauri-Shop-Verfügbarkeit ist als serverspezifisch gekennzeichnet.
+- Fehlende Boss- und Instanzangaben für Gepanzerten Razzashiraptor, Drachen des Nordwinds, Drachen des Südwinds, Experiment 12-B, Blaudrachen und Astrale Wolkenschlange ergänzt.
+- Der Vitriolsteindrache bleibt auf normaler Schwierigkeit mehrfach farmbar.
+- Eigene Bildpfade funktionieren auch für Mounts ohne Mount-Journal-ID.
+- Symbol für Hauptfenster und Taskleiste gesetzt; Release-Einstellungen des Katalogeditors an die eigenständige Hauptanwendung angeglichen.
+
+Öffentliche Alpha: Fehler, Duplikate und abweichende Serverregeln sind weiterhin möglich. Tauri-Shop-Angebote gelten für Tauri.
+
+### Español
+
+- Añadir y corregir intentos anteriores por personaje y objetivo.
+- Los intentos anteriores se incluyen en los totales y las probabilidades acumuladas, sin crear bloqueos actuales ni contar como intentos de hoy.
+- 23 monturas nuevas y 39 entradas actualizadas: 60 ofertas de la tienda de Tauri representadas por 62 monturas individuales. El catálogo contiene 626 entradas.
+- 62 imágenes de monturas y nombres revisados en alemán, inglés y español. La disponibilidad en la tienda de Tauri se indica como específica del servidor.
+- Añadidos los datos de jefes e instancias que faltaban para Raptor Razzashi acorazado, Draco del viento del Norte, Draco del viento del Sur, Experimento 12-B, Draco azul y Dragón nimbo astral.
+- El Draco de piedra vítreo sigue permitiendo intentos repetidos en dificultad normal.
+- Rutas de imagen propias para monturas sin ID de la guía.
+- Icono establecido para la ventana principal y la barra de tareas; configuración Release del editor alineada con la aplicación autónoma.
+
+Alfa pública: puede haber errores, duplicados y diferencias entre servidores. La disponibilidad de la tienda de Tauri se aplica a Tauri.
+
 ## [0.5.0 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.0-alpha) — 2026-12-08
 
 ### English
@@ -152,3 +193,4 @@ El filtro de expansión no garantiza la misma disponibilidad ni los mismos méto
 - Primera versión alfa pública con colección de monturas, gestión de personajes, seguimiento de farmeo y bloqueos, copias de seguridad y avisos de actualización.
 - Interfaz en inglés, alemán y español.
 - Entradas del catálogo que empiezan por A revisadas manualmente; resto todavía sin revisar.
+

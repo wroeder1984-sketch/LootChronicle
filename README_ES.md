@@ -2,28 +2,27 @@
 
 **Tu colección. Tus personajes. Tu lista de farmeo.**
 
-![Version](https://img.shields.io/badge/Version-0.5.0_Alpha-orange)
+![Version](https://img.shields.io/badge/Version-0.5.1_Alpha-orange)
 ![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 ![Price](https://img.shields.io/badge/Price-Free-green)
 
 Aplicación gratuita para Windows que permite registrar manualmente monturas, intentos de farmeo y drops legendarios de varios personajes de WoW.
 
-**[Descargar 0.5.0 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.0-alpha)** · [Cambios](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
+**[Descargar 0.5.1 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.1-alpha)** · [Cambios](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
 [English](README.md) | [Deutsch](README_DE.md) | Español
 
-## Novedades de 0.5.0 Alpha
+## Novedades de 0.5.1 Alpha
 
-- Nueva vista de farmeo con secciones desplegables por personaje.
-- Objetivos de monturas compartidos automáticamente entre personajes.
-- Casillas para intentos diarios/semanales y “+1” para intentos ilimitados.
-- Deshacer intentos registrados por error.
-- Pestaña de legendarios con asignación de personaje.
-- Drops y componentes obtenidos guardados por personaje.
-- Configuración guiada e introducción multilingüe con botones de idioma.
-- Catálogo y editor simplificados.
-- Copias de seguridad ampliadas y nuevo icono.
+- Añadir y corregir intentos anteriores por personaje y objetivo.
+- Los intentos anteriores se incluyen en los totales y las probabilidades acumuladas, sin crear bloqueos actuales ni contar como intentos de hoy.
+- 23 monturas nuevas y 39 entradas actualizadas: 60 ofertas de la tienda de Tauri representadas por 62 monturas individuales. El catálogo contiene 626 entradas.
+- 62 imágenes de monturas y nombres revisados en alemán, inglés y español. La disponibilidad en la tienda de Tauri se indica como específica del servidor.
+- Añadidos los datos de jefes e instancias que faltaban para Raptor Razzashi acorazado, Draco del viento del Norte, Draco del viento del Sur, Experimento 12-B, Draco azul y Dragón nimbo astral.
+- El Draco de piedra vítreo sigue permitiendo intentos repetidos en dificultad normal.
+- Rutas de imagen propias para monturas sin ID de la guía.
+- Icono establecido para la ventana principal y la barra de tareas; configuración Release del editor alineada con la aplicación autónoma.
 
 ## Farmeo y seguimiento de legendarios
 
@@ -37,7 +36,7 @@ Se registran drops y componentes, no todos los materiales de fabricación, misio
 
 Busca en el catálogo, marca las monturas que ya tienes y selecciona tus objetivos compartidos con la estrella. Elige una expansión desde Classic hasta Legion y oculta opcionalmente el contenido posterior.
 
-## Capturas — 0.5.0 Alpha
+## Capturas — 0.5.0 Alpha (interfaz anterior)
 
 ### Vista de farmeo
 
@@ -53,9 +52,9 @@ Busca en el catálogo, marca las monturas que ya tienes y selecciona tus objetiv
 
 ## Primeros pasos
 
-1. Descarga **v0.5.0-alpha.zip** desde los Assets de la versión.
+1. Descarga **v0.5.1-alpha.zip** desde los Assets de la versión.
 2. Extrae el archivo completo.
-3. Abre la carpeta incluida **v0.5.0-alpha** y ejecuta **LootChronicle.exe**.
+3. Abre la carpeta incluida **v0.5.1-alpha** y ejecuta **LootChronicle.exe**.
 4. Elige idioma y expansión.
 5. Añade personajes y selecciona objetivos de monturas.
 6. Asigna los legendarios al personaje correspondiente.
@@ -86,19 +85,17 @@ Crea una copia de seguridad antes de actualizar. Los datos personales se guardan
 
 `%LOCALAPPDATA%\LootChronicle`
 
-## VirusTotal y hashes comprobados — 0.5.0 Alpha
+## VirusTotal y SHA-256 — 0.5.1 Alpha
 
-[Consultar el informe](https://www.virustotal.com/gui/file/9b8a9aee78b780a4875b1cfe38c5acfc29ab5dd7f13bfba3734f462095f1bc41/detection)
+La EXE final y la EXE del ZIP se han comprobado. Ambos hashes coinciden con el identificador del informe.
 
-**LootChronicle.exe SHA-256:**
+[Informe de VirusTotal](https://www.virustotal.com/gui/file/3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940/detection)
 
-`9b8a9aee78b780a4875b1cfe38c5acfc29ab5dd7f13bfba3734f462095f1bc41`
+**LootChronicle.exe SHA-256:** `3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940`
 
-**v0.5.0-alpha.zip SHA-256:**
+**v0.5.1-alpha.zip SHA-256:** `050128df9fc4d68fca23edd399434f22c25adf20d1589bb28e96d8eba3458bd0`
 
-`85b02b44715082c575422f8cb96e3da615af6c6235ae16a758efe24e21ec0304`
-
-Se ha comprobado que el EXE incluido en el ZIP coincide con el identificador del informe. Consulta el informe para los resultados actuales; un análisis no garantiza la seguridad. Cada nueva compilación necesita una nueva comprobación.
+El hash de la EXE del ZIP debe coincidir con el identificador del informe. Un análisis no garantiza la seguridad; cada compilación nueva requiere otra comprobación.
 
 ## Alfa pública
 
@@ -106,7 +103,7 @@ Todavía puede haber errores, duplicados y datos de farmeo incorrectos. Comunica
 
 El filtro de expansión no verifica la disponibilidad, probabilidades o reinicios de cada servidor privado.
 
-## Actualizaciones previstas — no incluidas en 0.5.0
+## Actualizaciones previstas — no incluidas en 0.5.1
 
 - Aplicaciones complementarias para Android y iPhone.
 - Sincronización opcional entre PC y móvil mediante Azure.
@@ -130,3 +127,4 @@ Loot Chronicle es gratuito. Las donaciones son opcionales y no desbloquean funci
 Proyecto independiente de fans, sin afiliación ni respaldo de Blizzard Entertainment o de operadores de servidores privados.
 
 Las marcas y los recursos gráficos de World of Warcraft pertenecen a sus respectivos propietarios. La fuente Cinzel se distribuye bajo la SIL Open Font License; su licencia está incluida.
+

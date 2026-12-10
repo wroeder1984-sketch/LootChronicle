@@ -2,28 +2,27 @@
 
 **Deine Sammlung. Deine Charaktere. Deine Farming-Checkliste.**
 
-![Version](https://img.shields.io/badge/Version-0.5.0_Alpha-orange)
+![Version](https://img.shields.io/badge/Version-0.5.1_Alpha-orange)
 ![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 ![Price](https://img.shields.io/badge/Price-Free-green)
 
 Kostenlose Windows-Anwendung zur manuellen Verwaltung von WoW-Mounts, Farmversuchen und Legendary-Drops über mehrere Charaktere.
 
-**[0.5.0 Alpha herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.0-alpha)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
+**[0.5.1 Alpha herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.1-alpha)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
 [English](README.md) | Deutsch | [Español](README_ES.md)
 
-## Neu in 0.5.0 Alpha
+## Neu in 0.5.1 Alpha
 
-- Neue Farmingübersicht mit aufklappbaren Charakterbereichen.
-- Gemeinsame Mount-Farmziele automatisch bei deinen Charakteren.
-- Haken für tägliche/wöchentliche Versuche und „+1“ für unbegrenzte Versuche.
-- Versehentlich eingetragene Versuche rückgängig machen.
-- Eigener Legendary-Tab mit Charakterzuordnung.
-- Erhaltene Legendary-Drops und Komponenten pro Charakter gespeichert.
-- Geführte Einrichtung und mehrsprachige Einführung mit Sprachbuttons.
-- Vereinfachter Mount-Katalog und Katalogeditor.
-- Erweiterte Backups und neues Anwendungssymbol.
+- Frühere Farmversuche je Charakter und Ziel nachtragen und korrigieren.
+- Frühere Versuche fließen in Gesamtzahlen und kumulierte Wahrscheinlichkeiten ein. Sie erzeugen keine aktuellen Sperren und zählen nicht als heutige Runs.
+- 23 neue Mounts und 39 vorhandene Einträge ergänzt: 60 Tauri-Shop-Angebote werden durch 62 einzelne Mounts abgedeckt. Der Katalog enthält jetzt 626 Einträge.
+- 62 Mount-Bilder ergänzt sowie deutsche, englische und spanische Namen geprüft. Tauri-Shop-Verfügbarkeit ist als serverspezifisch gekennzeichnet.
+- Fehlende Boss- und Instanzangaben für Gepanzerten Razzashiraptor, Drachen des Nordwinds, Drachen des Südwinds, Experiment 12-B, Blaudrachen und Astrale Wolkenschlange ergänzt.
+- Der Vitriolsteindrache bleibt auf normaler Schwierigkeit mehrfach farmbar.
+- Eigene Bildpfade funktionieren auch für Mounts ohne Mount-Journal-ID.
+- Symbol für Hauptfenster und Taskleiste gesetzt; Release-Einstellungen des Katalogeditors an die eigenständige Hauptanwendung angeglichen.
 
 ## Farming und Legendary-Tracking
 
@@ -37,7 +36,7 @@ Das Tracking umfasst Drops und Komponenten, keine vollständigen Herstellungsmat
 
 Durchsuche den Katalog, markiere bereits erhaltene Mounts und wähle mit dem Stern deine gemeinsamen Farmziele aus. Wähle eine Erweiterung von Classic bis Legion und blende auf Wunsch spätere Inhalte aus.
 
-## Screenshots — 0.5.0 Alpha
+## Screenshots — 0.5.0 Alpha (bisherige Oberfläche)
 
 ### Farmingübersicht
 
@@ -53,9 +52,9 @@ Durchsuche den Katalog, markiere bereits erhaltene Mounts und wähle mit dem Ste
 
 ## Erste Schritte
 
-1. **v0.5.0-alpha.zip** unter den Assets des Releases herunterladen.
+1. **v0.5.1-alpha.zip** unter den Assets des Releases herunterladen.
 2. Das vollständige Archiv entpacken.
-3. Den enthaltenen Ordner **v0.5.0-alpha** öffnen und **LootChronicle.exe** starten.
+3. Den enthaltenen Ordner **v0.5.1-alpha** öffnen und **LootChronicle.exe** starten.
 4. Sprache und Erweiterung auswählen.
 5. Charaktere anlegen und Mount-Farmziele auswählen.
 6. Legendary-Ziele dem gewünschten Charakter zuordnen.
@@ -86,19 +85,17 @@ Vor einem Update bitte ein Backup erstellen. Deine Benutzerdaten liegen getrennt
 
 `%LOCALAPPDATA%\LootChronicle`
 
-## VirusTotal und geprüfte Hashwerte — 0.5.0 Alpha
+## VirusTotal und SHA-256 — 0.5.1 Alpha
 
-[Bericht öffnen](https://www.virustotal.com/gui/file/9b8a9aee78b780a4875b1cfe38c5acfc29ab5dd7f13bfba3734f462095f1bc41/detection)
+Die fertige EXE und die EXE im ZIP wurden geprüft. Beide Hashwerte stimmen mit der Dateikennung des Berichts überein.
 
-**LootChronicle.exe SHA-256:**
+[VirusTotal-Bericht](https://www.virustotal.com/gui/file/3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940/detection)
 
-`9b8a9aee78b780a4875b1cfe38c5acfc29ab5dd7f13bfba3734f462095f1bc41`
+**LootChronicle.exe SHA-256:** `3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940`
 
-**v0.5.0-alpha.zip SHA-256:**
+**v0.5.1-alpha.zip SHA-256:** `050128df9fc4d68fca23edd399434f22c25adf20d1589bb28e96d8eba3458bd0`
 
-`85b02b44715082c575422f8cb96e3da615af6c6235ae16a758efe24e21ec0304`
-
-Die EXE im Release-ZIP wurde geprüft und stimmt mit der Dateikennung des Berichts überein. Aktuelle Erkennungsergebnisse stehen im Bericht; ein Scan ist keine Sicherheitsgarantie. Jeder neue Build benötigt eine neue Prüfung.
+Der Hash der EXE im ZIP muss mit der Dateikennung des Berichts übereinstimmen. Ein Scan garantiert keine Sicherheit; jeder neue Build benötigt eine neue Prüfung.
 
 ## Öffentliche Alpha
 
@@ -106,7 +103,7 @@ Katalogfehler, Duplikate und falsche Farmingangaben sind weiterhin möglich. Bit
 
 Der Erweiterungsfilter prüft nicht die Verfügbarkeit, Dropchancen oder Reset-Regeln jedes Privatservers.
 
-## Geplante Updates — noch nicht in 0.5.0 enthalten
+## Geplante Updates — noch nicht in 0.5.1 enthalten
 
 - Begleitende Apps für Android und iPhone.
 - Optionale Synchronisierung zwischen PC und Handy über Azure.
@@ -130,3 +127,4 @@ Loot Chronicle ist kostenlos. Spenden sind freiwillig und schalten keine zusätz
 Unabhängiges Fanprojekt ohne Verbindung zu oder Unterstützung durch Blizzard Entertainment oder einen Privatserver-Betreiber.
 
 World-of-Warcraft-Marken und Spielgrafiken gehören ihren jeweiligen Rechteinhabern. Die enthaltene Schrift Cinzel steht unter der SIL Open Font License; die Lizenz wird mitgeliefert.
+
