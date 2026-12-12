@@ -2,27 +2,26 @@
 
 **Deine Sammlung. Deine Charaktere. Deine Farming-Checkliste.**
 
-![Version](https://img.shields.io/badge/Version-0.5.1_Alpha-orange)
+![Version](https://img.shields.io/badge/Version-0.6.0_Beta-blue)
 ![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 ![Price](https://img.shields.io/badge/Price-Free-green)
 
-Kostenlose Windows-Anwendung zur manuellen Verwaltung von WoW-Mounts, Farmversuchen und Legendary-Drops über mehrere Charaktere.
+Kostenlose Windows-Anwendung zur manuellen Verwaltung von WoW-Mounts, Haustieren, Farmversuchen und Legendary-Drops über mehrere Charaktere.
 
-**[0.5.1 Alpha herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.1-alpha)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
+**[0.6.0 Beta herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.0-beta)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
 [English](README.md) | Deutsch | [Español](README_ES.md)
 
-## Neu in 0.5.1 Alpha
+## Neu in 0.6.0 Beta
 
-- Frühere Farmversuche je Charakter und Ziel nachtragen und korrigieren.
-- Frühere Versuche fließen in Gesamtzahlen und kumulierte Wahrscheinlichkeiten ein. Sie erzeugen keine aktuellen Sperren und zählen nicht als heutige Runs.
-- 23 neue Mounts und 39 vorhandene Einträge ergänzt: 60 Tauri-Shop-Angebote werden durch 62 einzelne Mounts abgedeckt. Der Katalog enthält jetzt 626 Einträge.
-- 62 Mount-Bilder ergänzt sowie deutsche, englische und spanische Namen geprüft. Tauri-Shop-Verfügbarkeit ist als serverspezifisch gekennzeichnet.
-- Fehlende Boss- und Instanzangaben für Gepanzerten Razzashiraptor, Drachen des Nordwinds, Drachen des Südwinds, Experiment 12-B, Blaudrachen und Astrale Wolkenschlange ergänzt.
-- Der Vitriolsteindrache bleibt auf normaler Schwierigkeit mehrfach farmbar.
-- Eigene Bildpfade funktionieren auch für Mounts ohne Mount-Journal-ID.
-- Symbol für Hauptfenster und Taskleiste gesetzt; Release-Einstellungen des Katalogeditors an die eigenständige Hauptanwendung angeglichen.
+- Erste öffentliche Beta: Haustier-Sammlung und Haustier-Farming ergänzen Mounts und Legendary-Drops.
+- 88 bis Legion verfügbare, farmbare Raid- und Dungeon-Haustiere aufgenommen: 78 Raid-Pets und 10 Dungeon-Pets.
+- Haustier-Katalog nach Instanz-Erweiterung und darunter nach Raid oder Dungeon auf- und zuklappbar.
+- Eigene Exemplare von 0/3 bis 3/3 über Plus/Minus erfassen und Farmziele mit dem Stern auswählen.
+- Haustiere suchen und nach Sammlungsfortschritt oder Farmzielen filtern; die gewählte Erweiterungsbegrenzung wird berücksichtigt.
+- Alle 88 Haustier-Icons eingebettet, einschließlich der zuvor fehlenden Bilder aus Schlacht um Orgrimmar, Warlords of Draenor und Legion.
+- Programm- und Dateiversion auf 0.6.0 Beta aktualisiert.
 
 ## Farming und Legendary-Tracking
 
@@ -52,9 +51,9 @@ Durchsuche den Katalog, markiere bereits erhaltene Mounts und wähle mit dem Ste
 
 ## Erste Schritte
 
-1. **v0.5.1-alpha.zip** unter den Assets des Releases herunterladen.
+1. **v0.6.0-beta.zip** unter den Assets des Releases herunterladen.
 2. Das vollständige Archiv entpacken.
-3. Den enthaltenen Ordner **v0.5.1-alpha** öffnen und **LootChronicle.exe** starten.
+3. Den enthaltenen Ordner **v0.6.0-beta** öffnen und **LootChronicle.exe** starten.
 4. Sprache und Erweiterung auswählen.
 5. Charaktere anlegen und Mount-Farmziele auswählen.
 6. Legendary-Ziele dem gewünschten Charakter zuordnen.
@@ -85,34 +84,33 @@ Vor einem Update bitte ein Backup erstellen. Deine Benutzerdaten liegen getrennt
 
 `%LOCALAPPDATA%\LootChronicle`
 
-## VirusTotal und SHA-256 — 0.5.1 Alpha
+## VirusTotal und SHA-256 — 0.6.0 Beta
 
 Die fertige EXE und die EXE im ZIP wurden geprüft. Beide Hashwerte stimmen mit der Dateikennung des Berichts überein.
 
-[VirusTotal-Bericht](https://www.virustotal.com/gui/file/3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940/detection)
+[VirusTotal-Bericht](https://www.virustotal.com/gui/file/d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f/detection)
 
-**LootChronicle.exe SHA-256:** `3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940`
+**LootChronicle.exe SHA-256:** `d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f`
 
-**v0.5.1-alpha.zip SHA-256:** `050128df9fc4d68fca23edd399434f22c25adf20d1589bb28e96d8eba3458bd0`
+**v0.6.0-beta.zip SHA-256:** `54abb2fcba0ef8e6a2a6b3e48aa300285787875fe96d2559e3299fa6cdccf313`
 
 Der Hash der EXE im ZIP muss mit der Dateikennung des Berichts übereinstimmen. Ein Scan garantiert keine Sicherheit; jeder neue Build benötigt eine neue Prüfung.
 
-## Öffentliche Alpha
+## Öffentliche Beta
 
 Katalogfehler, Duplikate und falsche Farmingangaben sind weiterhin möglich. Bitte meldet falsche Einträge über das Programm oder die Community-Kanäle.
 
 Der Erweiterungsfilter prüft nicht die Verfügbarkeit, Dropchancen oder Reset-Regeln jedes Privatservers.
 
-## Geplante Updates — noch nicht in 0.5.1 enthalten
+## Geplante Updates — noch nicht in 0.6.0 enthalten
 
 - Begleitende Apps für Android und iPhone.
 - Optionale Synchronisierung zwischen PC und Handy über Azure.
 - Weiterhin lokale PC-Nutzung ohne Cloud-Konto.
 - Weitere Legendary-Ziele und Verbesserungen am Komponenten-Tracking.
-- Farmbare Pets aus Raids und Dungeons.
 - Weitere Verbesserungen an Oberfläche und Katalog.
 
-Veröffentlichungstermine stehen noch nicht fest. Pets, Handy-Apps und Synchronisierung sind noch nicht enthalten. Spielzeuge gehören nicht zur aktuellen Roadmap.
+Veröffentlichungstermine stehen noch nicht fest. Handy-Apps und Synchronisierung sind noch nicht enthalten. Spielzeuge gehören nicht zur aktuellen Roadmap.
 
 ## Feedback und Unterstützung
 
