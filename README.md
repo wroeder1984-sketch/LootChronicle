@@ -2,27 +2,26 @@
 
 **Your collection. Your characters. Your farming checklist.**
 
-![Version](https://img.shields.io/badge/Version-0.5.1_Alpha-orange)
+![Version](https://img.shields.io/badge/Version-0.6.0_Beta-blue)
 ![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 ![Price](https://img.shields.io/badge/Price-Free-green)
 
-Free Windows application for manually tracking WoW mount collections, farming attempts and legendary drops across multiple characters.
+Free Windows application for manually tracking WoW mount and pet collections, farming attempts and legendary drops across multiple characters.
 
-**[Download 0.5.1 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.1-alpha)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
+**[Download 0.6.0 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.0-beta)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
 English | [Deutsch](README_DE.md) | [Español](README_ES.md)
 
-## New in 0.5.1 Alpha
+## New in 0.6.0 Beta
 
-- Enter and correct previous farming attempts per character and target.
-- Previous attempts are included in totals and cumulative probability statistics, without creating current lockouts or counting as today's runs.
-- Added 23 mounts and updated 39 existing entries to cover 60 Tauri Shop offers as 62 individual mounts. The catalog now contains 626 entries.
-- Added 62 mount images and checked German, English and Spanish names. Tauri Shop availability is marked as server-specific.
-- Added missing boss and instance information for Armored Razzashi Raptor, Drake of the North Wind, Drake of the South Wind, Experiment 12-B, Blue Drake and Astral Cloud Serpent.
-- Vitreous Stone Drake remains repeatable for normal-difficulty runs.
-- Custom image paths work for mounts without a mount-journal ID.
-- Set the main-window/taskbar icon; aligned catalog-editor Release settings with the self-contained main application.
+- First public beta: pet collection and farming tracking join mounts and legendary drops.
+- Added 88 farmable raid and dungeon pets available by Legion: 78 raid pets and 10 dungeon pets.
+- Expand or collapse the pet catalog by instance expansion, then by raid or dungeon.
+- Track owned copies from 0/3 to 3/3 with plus/minus controls and select farming targets with the star.
+- Search pets and filter by collection progress or farming targets; the selected expansion limit still applies.
+- Embedded all 88 pet icons, including the missing Siege of Orgrimmar, Warlords of Draenor and Legion images.
+- Updated application and file versions to 0.6.0 Beta.
 
 ## Farming and legendary tracking
 
@@ -52,9 +51,9 @@ Browse the catalog, mark mounts you own and use the star to select shared farmin
 
 ## Getting started
 
-1. Download **v0.5.1-alpha.zip** from the release Assets.
+1. Download **v0.6.0-beta.zip** from the release Assets.
 2. Extract the complete archive.
-3. Open the included **v0.5.1-alpha** folder and launch **LootChronicle.exe**.
+3. Open the included **v0.6.0-beta** folder and launch **LootChronicle.exe**.
 4. Choose your language and expansion.
 5. Add your characters and select mount farming targets.
 6. Assign legendary targets to the character farming them.
@@ -85,34 +84,33 @@ Before updating, create a backup. Personal data are stored separately from the e
 
 `%LOCALAPPDATA%\LootChronicle`
 
-## VirusTotal and SHA-256 — 0.5.1 Alpha
+## VirusTotal and SHA-256 — 0.6.0 Beta
 
 The final executable and the executable inside the ZIP were checked and match the file hash in this report.
 
-[VirusTotal report](https://www.virustotal.com/gui/file/3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940/detection)
+[VirusTotal report](https://www.virustotal.com/gui/file/d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f/detection)
 
-**LootChronicle.exe SHA-256:** `3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940`
+**LootChronicle.exe SHA-256:** `d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f`
 
-**v0.5.1-alpha.zip SHA-256:** `050128df9fc4d68fca23edd399434f22c25adf20d1589bb28e96d8eba3458bd0`
+**v0.6.0-beta.zip SHA-256:** `54abb2fcba0ef8e6a2a6b3e48aa300285787875fe96d2559e3299fa6cdccf313`
 
 Check that the executable inside the ZIP matches the report's file hash. A scan is not a guarantee of safety; each new build requires a new check.
 
-## Public alpha
+## Public beta
 
 Catalog errors, duplicate entries and incorrect farming information may remain. Please report incorrect entries through the application or community channels.
 
 The expansion filter does not verify availability, drop rates or reset rules for every private server.
 
-## Planned updates — not included in 0.5.1
+## Planned updates — not included in 0.6.0
 
 - Android and iPhone companion apps.
 - Optional PC/mobile synchronization through Azure.
 - Continued local PC use without a cloud account.
 - More legendary targets and improvements to component tracking.
-- Pets obtainable from raids and dungeons.
 - Further interface improvements and catalog corrections.
 
-No release dates have been announced. Pets, mobile apps and synchronization are not included yet. Toys are not part of the current roadmap.
+No release dates have been announced. Mobile apps and synchronization are not included yet. Toys are not part of the current roadmap.
 
 ## Feedback and support
 
