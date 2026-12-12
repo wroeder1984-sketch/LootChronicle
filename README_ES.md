@@ -2,27 +2,26 @@
 
 **Tu colección. Tus personajes. Tu lista de farmeo.**
 
-![Version](https://img.shields.io/badge/Version-0.5.1_Alpha-orange)
+![Version](https://img.shields.io/badge/Version-0.6.0_Beta-blue)
 ![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 ![Price](https://img.shields.io/badge/Price-Free-green)
 
-Aplicación gratuita para Windows que permite registrar manualmente monturas, intentos de farmeo y drops legendarios de varios personajes de WoW.
+Aplicación gratuita para Windows que permite registrar manualmente monturas, mascotas, intentos de farmeo y drops legendarios de varios personajes de WoW.
 
-**[Descargar 0.5.1 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.1-alpha)** · [Cambios](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
+**[Descargar 0.6.0 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.0-beta)** · [Cambios](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
 [English](README.md) | [Deutsch](README_DE.md) | Español
 
-## Novedades de 0.5.1 Alpha
+## Novedades de 0.6.0 Beta
 
-- Añadir y corregir intentos anteriores por personaje y objetivo.
-- Los intentos anteriores se incluyen en los totales y las probabilidades acumuladas, sin crear bloqueos actuales ni contar como intentos de hoy.
-- 23 monturas nuevas y 39 entradas actualizadas: 60 ofertas de la tienda de Tauri representadas por 62 monturas individuales. El catálogo contiene 626 entradas.
-- 62 imágenes de monturas y nombres revisados en alemán, inglés y español. La disponibilidad en la tienda de Tauri se indica como específica del servidor.
-- Añadidos los datos de jefes e instancias que faltaban para Raptor Razzashi acorazado, Draco del viento del Norte, Draco del viento del Sur, Experimento 12-B, Draco azul y Dragón nimbo astral.
-- El Draco de piedra vítreo sigue permitiendo intentos repetidos en dificultad normal.
-- Rutas de imagen propias para monturas sin ID de la guía.
-- Icono establecido para la ventana principal y la barra de tareas; configuración Release del editor alineada con la aplicación autónoma.
+- Primera beta pública: colección y seguimiento de farmeo de mascotas junto a monturas y drops legendarios.
+- Añadidas 88 mascotas de bandas y mazmorras disponibles hasta Legion: 78 de bandas y 10 de mazmorras.
+- Catálogo de mascotas desplegable por expansión de la instancia y después por banda o mazmorra.
+- Registro de ejemplares de 0/3 a 3/3 con botones más/menos y selección de objetivos mediante la estrella.
+- Búsqueda y filtros por progreso de colección u objetivos; se respeta el límite de expansión seleccionado.
+- Incluidos los 88 iconos de mascotas, también los que faltaban de Asedio de Orgrimmar, Warlords of Draenor y Legion.
+- Versión de aplicación y archivo actualizada a 0.6.0 Beta.
 
 ## Farmeo y seguimiento de legendarios
 
@@ -52,9 +51,9 @@ Busca en el catálogo, marca las monturas que ya tienes y selecciona tus objetiv
 
 ## Primeros pasos
 
-1. Descarga **v0.5.1-alpha.zip** desde los Assets de la versión.
+1. Descarga **v0.6.0-beta.zip** desde los Assets de la versión.
 2. Extrae el archivo completo.
-3. Abre la carpeta incluida **v0.5.1-alpha** y ejecuta **LootChronicle.exe**.
+3. Abre la carpeta incluida **v0.6.0-beta** y ejecuta **LootChronicle.exe**.
 4. Elige idioma y expansión.
 5. Añade personajes y selecciona objetivos de monturas.
 6. Asigna los legendarios al personaje correspondiente.
@@ -85,34 +84,33 @@ Crea una copia de seguridad antes de actualizar. Los datos personales se guardan
 
 `%LOCALAPPDATA%\LootChronicle`
 
-## VirusTotal y SHA-256 — 0.5.1 Alpha
+## VirusTotal y SHA-256 — 0.6.0 Beta
 
 La EXE final y la EXE del ZIP se han comprobado. Ambos hashes coinciden con el identificador del informe.
 
-[Informe de VirusTotal](https://www.virustotal.com/gui/file/3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940/detection)
+[Informe de VirusTotal](https://www.virustotal.com/gui/file/d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f/detection)
 
-**LootChronicle.exe SHA-256:** `3212ba83d1e1686d3af98a1a620988ac9c5ae7b0ade1222bfa34c4ef52fcf940`
+**LootChronicle.exe SHA-256:** `d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f`
 
-**v0.5.1-alpha.zip SHA-256:** `050128df9fc4d68fca23edd399434f22c25adf20d1589bb28e96d8eba3458bd0`
+**v0.6.0-beta.zip SHA-256:** `54abb2fcba0ef8e6a2a6b3e48aa300285787875fe96d2559e3299fa6cdccf313`
 
 El hash de la EXE del ZIP debe coincidir con el identificador del informe. Un análisis no garantiza la seguridad; cada compilación nueva requiere otra comprobación.
 
-## Alfa pública
+## Beta pública
 
 Todavía puede haber errores, duplicados y datos de farmeo incorrectos. Comunica los errores mediante la aplicación o los canales de la comunidad.
 
 El filtro de expansión no verifica la disponibilidad, probabilidades o reinicios de cada servidor privado.
 
-## Actualizaciones previstas — no incluidas en 0.5.1
+## Actualizaciones previstas — no incluidas en 0.6.0
 
 - Aplicaciones complementarias para Android y iPhone.
 - Sincronización opcional entre PC y móvil mediante Azure.
 - Uso local del PC sin cuenta en la nube.
 - Más objetivos legendarios y mejoras del seguimiento de componentes.
-- Mascotas obtenibles en bandas y mazmorras.
 - Más mejoras de interfaz y correcciones del catálogo.
 
-No hay fechas anunciadas. Mascotas, aplicaciones móviles y sincronización todavía no están incluidos. Los juguetes no forman parte de la hoja de ruta actual.
+No hay fechas anunciadas. Las aplicaciones móviles y la sincronización todavía no están incluidas. Los juguetes no forman parte de la hoja de ruta actual.
 
 ## Contacto y apoyo
 
