@@ -2,6 +2,44 @@
 
 Changes are listed by release, newest first. Each release includes English, German and Spanish notes.
 
+## [0.6.0 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.0-beta) — 2026-12-12
+
+### English
+
+- First public beta: pet collection and farming tracking join mounts and legendary drops.
+- Added 88 farmable raid and dungeon pets available by Legion: 78 raid pets and 10 dungeon pets.
+- Expand or collapse the pet catalog by instance expansion, then by raid or dungeon.
+- Track owned copies from 0/3 to 3/3 with plus/minus controls and select farming targets with the star.
+- Search pets and filter by collection progress or farming targets; the selected expansion limit still applies.
+- Embedded all 88 pet icons, including the missing Siege of Orgrimmar, Warlords of Draenor and Legion images.
+- Updated application and file versions to 0.6.0 Beta.
+
+The catalog covers farmable raid/dungeon pets, not every WoW pet. Server availability and reset rules may differ.
+
+### Deutsch
+
+- Erste öffentliche Beta: Haustier-Sammlung und Haustier-Farming ergänzen Mounts und Legendary-Drops.
+- 88 bis Legion verfügbare, farmbare Raid- und Dungeon-Haustiere aufgenommen: 78 Raid-Pets und 10 Dungeon-Pets.
+- Haustier-Katalog nach Instanz-Erweiterung und darunter nach Raid oder Dungeon auf- und zuklappbar.
+- Eigene Exemplare von 0/3 bis 3/3 über Plus/Minus erfassen und Farmziele mit dem Stern auswählen.
+- Haustiere suchen und nach Sammlungsfortschritt oder Farmzielen filtern; die gewählte Erweiterungsbegrenzung wird berücksichtigt.
+- Alle 88 Haustier-Icons eingebettet, einschließlich der zuvor fehlenden Bilder aus Schlacht um Orgrimmar, Warlords of Draenor und Legion.
+- Programm- und Dateiversion auf 0.6.0 Beta aktualisiert.
+
+Der Katalog umfasst farmbare Raid-/Dungeon-Haustiere, nicht sämtliche WoW-Haustiere. Verfügbarkeit und Reset-Regeln können je Server abweichen.
+
+### Español
+
+- Primera beta pública: colección y seguimiento de farmeo de mascotas junto a monturas y drops legendarios.
+- Añadidas 88 mascotas de bandas y mazmorras disponibles hasta Legion: 78 de bandas y 10 de mazmorras.
+- Catálogo de mascotas desplegable por expansión de la instancia y después por banda o mazmorra.
+- Registro de ejemplares de 0/3 a 3/3 con botones más/menos y selección de objetivos mediante la estrella.
+- Búsqueda y filtros por progreso de colección u objetivos; se respeta el límite de expansión seleccionado.
+- Incluidos los 88 iconos de mascotas, también los que faltaban de Asedio de Orgrimmar, Warlords of Draenor y Legion.
+- Versión de aplicación y archivo actualizada a 0.6.0 Beta.
+
+El catálogo cubre mascotas de bandas y mazmorras, no todas las mascotas de WoW. La disponibilidad y los reinicios pueden variar según el servidor.
+
 ## [0.5.1 Alpha](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.5.1-alpha)
 
 ### English
