@@ -2,6 +2,32 @@
 
 Changes are listed by release, newest first. Each release includes English, German and Spanish notes.
 
+## [0.6.1 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.1-beta) — 2026-12-14
+
+### English
+
+- Restricted the pet catalog to **78 raid pets**.
+- Removed all **10 dungeon and dungeon-event pets**, including Deadmines, Scarlet Monastery and the dungeon version of Zul'Aman.
+- Retained the existing data and images for all remaining raid pets.
+- Expansion and raid groups remain expandable; collection tracking from 0/3 to 3/3, search and farming targets remain available.
+- Updated the application version label to **0.6.1 Beta**.
+
+### Deutsch
+
+- Haustier-Katalog auf **78 Raid-Haustiere** begrenzt.
+- Alle **10 Dungeon- und Dungeon-Event-Pets** entfernt, darunter Todesminen, Scharlachrotes Kloster und die Dungeon-Version von Zul'Aman.
+- Daten und Bilder aller verbleibenden Raid-Haustiere beibehalten.
+- Erweiterungen und Raids bleiben aufklappbar; Besitz von 0/3 bis 3/3, Suche und Farmziele stehen weiterhin zur Verfügung.
+- Versionsanzeige im Programm auf **0.6.1 Beta** aktualisiert.
+
+### Español
+
+- Catálogo limitado a **78 mascotas de bandas**.
+- Eliminadas las **10 mascotas de mazmorras y eventos de mazmorra**, incluidas Minas de la Muerte, Monasterio Escarlata y la versión de mazmorra de Zul'Aman.
+- Conservados los datos y las imágenes de las mascotas de bandas restantes.
+- Se mantienen los grupos desplegables, el registro de 0/3 a 3/3 ejemplares, la búsqueda y los objetivos de farmeo.
+- Versión mostrada en la aplicación actualizada a **0.6.1 Beta**.
+
 ## [0.6.0 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.0-beta) — 2026-12-12
 
 ### English
