@@ -2,26 +2,24 @@
 
 **Deine Sammlung. Deine Charaktere. Deine Farming-Checkliste.**
 
-![Version](https://img.shields.io/badge/Version-0.6.0_Beta-blue)
+![Version](https://img.shields.io/badge/Version-0.6.1_Beta-blue)
 ![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 ![Price](https://img.shields.io/badge/Price-Free-green)
 
 Kostenlose Windows-Anwendung zur manuellen Verwaltung von WoW-Mounts, Haustieren, Farmversuchen und Legendary-Drops über mehrere Charaktere.
 
-**[0.6.0 Beta herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.0-beta)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
+**[0.6.1 Beta herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.1-beta)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
 [English](README.md) | Deutsch | [Español](README_ES.md)
 
-## Neu in 0.6.0 Beta
+## Neu in 0.6.1 Beta
 
-- Erste öffentliche Beta: Haustier-Sammlung und Haustier-Farming ergänzen Mounts und Legendary-Drops.
-- 88 bis Legion verfügbare, farmbare Raid- und Dungeon-Haustiere aufgenommen: 78 Raid-Pets und 10 Dungeon-Pets.
-- Haustier-Katalog nach Instanz-Erweiterung und darunter nach Raid oder Dungeon auf- und zuklappbar.
-- Eigene Exemplare von 0/3 bis 3/3 über Plus/Minus erfassen und Farmziele mit dem Stern auswählen.
-- Haustiere suchen und nach Sammlungsfortschritt oder Farmzielen filtern; die gewählte Erweiterungsbegrenzung wird berücksichtigt.
-- Alle 88 Haustier-Icons eingebettet, einschließlich der zuvor fehlenden Bilder aus Schlacht um Orgrimmar, Warlords of Draenor und Legion.
-- Programm- und Dateiversion auf 0.6.0 Beta aktualisiert.
+- Haustier-Katalog auf **78 Raid-Haustiere** begrenzt.
+- Alle **10 Dungeon- und Dungeon-Event-Pets** entfernt, darunter Todesminen, Scharlachrotes Kloster und die Dungeon-Version von Zul'Aman.
+- Daten und Bilder aller verbleibenden Raid-Haustiere beibehalten.
+- Erweiterungen und Raids bleiben aufklappbar; Besitz von 0/3 bis 3/3, Suche und Farmziele stehen weiterhin zur Verfügung.
+- Versionsanzeige im Programm auf **0.6.1 Beta** aktualisiert.
 
 ## Farming und Legendary-Tracking
 
@@ -51,9 +49,9 @@ Durchsuche den Katalog, markiere bereits erhaltene Mounts und wähle mit dem Ste
 
 ## Erste Schritte
 
-1. **v0.6.0-beta.zip** unter den Assets des Releases herunterladen.
+1. **v0.6.1-beta.zip** unter den Assets des Releases herunterladen.
 2. Das vollständige Archiv entpacken.
-3. Den enthaltenen Ordner **v0.6.0-beta** öffnen und **LootChronicle.exe** starten.
+3. Den enthaltenen Ordner **v0.6.1-beta** öffnen und **LootChronicle.exe** starten.
 4. Sprache und Erweiterung auswählen.
 5. Charaktere anlegen und Mount-Farmziele auswählen.
 6. Legendary-Ziele dem gewünschten Charakter zuordnen.
@@ -84,17 +82,13 @@ Vor einem Update bitte ein Backup erstellen. Deine Benutzerdaten liegen getrennt
 
 `%LOCALAPPDATA%\LootChronicle`
 
-## VirusTotal und SHA-256 — 0.6.0 Beta
+## VirusTotal und SHA-256 — 0.6.1 Beta
 
-Die fertige EXE und die EXE im ZIP wurden geprüft. Beide Hashwerte stimmen mit der Dateikennung des Berichts überein.
+[VirusTotal-Bericht](https://www.virustotal.com/gui/file/743318a264af67b3bf483fa2f95fc8018337398b0881a1b8036c2e939b635811/detection) — **0/66 Erkennungen**, geprüft am 14.12.2026.
 
-[VirusTotal-Bericht](https://www.virustotal.com/gui/file/d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f/detection)
+**SHA-256 der EXE, für die dieser Bericht gilt:** `743318a264af67b3bf483fa2f95fc8018337398b0881a1b8036c2e939b635811`
 
-**LootChronicle.exe SHA-256:** `d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f`
-
-**v0.6.0-beta.zip SHA-256:** `54abb2fcba0ef8e6a2a6b3e48aa300285787875fe96d2559e3299fa6cdccf313`
-
-Der Hash der EXE im ZIP muss mit der Dateikennung des Berichts übereinstimmen. Ein Scan garantiert keine Sicherheit; jeder neue Build benötigt eine neue Prüfung.
+Den Hash der EXE mit dem Bericht vergleichen. Er gilt nur für diese konkrete Datei; ein neuer Build benötigt eine neue Prüfung. Die ZIP-Prüfsumme zeigt GitHub nach dem Upload am Release-Asset an.
 
 ## Öffentliche Beta
 
@@ -102,7 +96,7 @@ Katalogfehler, Duplikate und falsche Farmingangaben sind weiterhin möglich. Bit
 
 Der Erweiterungsfilter prüft nicht die Verfügbarkeit, Dropchancen oder Reset-Regeln jedes Privatservers.
 
-## Geplante Updates — noch nicht in 0.6.0 enthalten
+## Geplante Updates — noch nicht in 0.6.1 enthalten
 
 - Begleitende Apps für Android und iPhone.
 - Optionale Synchronisierung zwischen PC und Handy über Azure.
