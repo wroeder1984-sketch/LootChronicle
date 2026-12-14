@@ -2,26 +2,24 @@
 
 **Your collection. Your characters. Your farming checklist.**
 
-![Version](https://img.shields.io/badge/Version-0.6.0_Beta-blue)
+![Version](https://img.shields.io/badge/Version-0.6.1_Beta-blue)
 ![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 ![Price](https://img.shields.io/badge/Price-Free-green)
 
 Free Windows application for manually tracking WoW mount and pet collections, farming attempts and legendary drops across multiple characters.
 
-**[Download 0.6.0 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.0-beta)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
+**[Download 0.6.1 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.1-beta)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
 English | [Deutsch](README_DE.md) | [Español](README_ES.md)
 
-## New in 0.6.0 Beta
+## New in 0.6.1 Beta
 
-- First public beta: pet collection and farming tracking join mounts and legendary drops.
-- Added 88 farmable raid and dungeon pets available by Legion: 78 raid pets and 10 dungeon pets.
-- Expand or collapse the pet catalog by instance expansion, then by raid or dungeon.
-- Track owned copies from 0/3 to 3/3 with plus/minus controls and select farming targets with the star.
-- Search pets and filter by collection progress or farming targets; the selected expansion limit still applies.
-- Embedded all 88 pet icons, including the missing Siege of Orgrimmar, Warlords of Draenor and Legion images.
-- Updated application and file versions to 0.6.0 Beta.
+- Restricted the pet catalog to **78 raid pets**.
+- Removed all **10 dungeon and dungeon-event pets**, including Deadmines, Scarlet Monastery and the dungeon version of Zul'Aman.
+- Retained the existing data and images for all remaining raid pets.
+- Expansion and raid groups remain expandable; collection tracking from 0/3 to 3/3, search and farming targets remain available.
+- Updated the application version label to **0.6.1 Beta**.
 
 ## Farming and legendary tracking
 
@@ -51,9 +49,9 @@ Browse the catalog, mark mounts you own and use the star to select shared farmin
 
 ## Getting started
 
-1. Download **v0.6.0-beta.zip** from the release Assets.
+1. Download **v0.6.1-beta.zip** from the release Assets.
 2. Extract the complete archive.
-3. Open the included **v0.6.0-beta** folder and launch **LootChronicle.exe**.
+3. Open the included **v0.6.1-beta** folder and launch **LootChronicle.exe**.
 4. Choose your language and expansion.
 5. Add your characters and select mount farming targets.
 6. Assign legendary targets to the character farming them.
@@ -84,17 +82,13 @@ Before updating, create a backup. Personal data are stored separately from the e
 
 `%LOCALAPPDATA%\LootChronicle`
 
-## VirusTotal and SHA-256 — 0.6.0 Beta
+## VirusTotal and SHA-256 — 0.6.1 Beta
 
-The final executable and the executable inside the ZIP were checked and match the file hash in this report.
+[VirusTotal report](https://www.virustotal.com/gui/file/743318a264af67b3bf483fa2f95fc8018337398b0881a1b8036c2e939b635811/detection) — **0/66 detections** when checked on December 14, 2026.
 
-[VirusTotal report](https://www.virustotal.com/gui/file/d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f/detection)
+**SHA-256 of the EXE covered by this report:** `743318a264af67b3bf483fa2f95fc8018337398b0881a1b8036c2e939b635811`
 
-**LootChronicle.exe SHA-256:** `d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f`
-
-**v0.6.0-beta.zip SHA-256:** `54abb2fcba0ef8e6a2a6b3e48aa300285787875fe96d2559e3299fa6cdccf313`
-
-Check that the executable inside the ZIP matches the report's file hash. A scan is not a guarantee of safety; each new build requires a new check.
+Compare the executable's hash with the report. It applies only to that exact file; a new build needs a new check. The release asset's ZIP checksum is shown by GitHub once the file is uploaded.
 
 ## Public beta
 
@@ -102,7 +96,7 @@ Catalog errors, duplicate entries and incorrect farming information may remain. 
 
 The expansion filter does not verify availability, drop rates or reset rules for every private server.
 
-## Planned updates — not included in 0.6.0
+## Planned updates — not included in 0.6.1
 
 - Android and iPhone companion apps.
 - Optional PC/mobile synchronization through Azure.
