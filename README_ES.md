@@ -2,26 +2,24 @@
 
 **Tu colección. Tus personajes. Tu lista de farmeo.**
 
-![Version](https://img.shields.io/badge/Version-0.6.0_Beta-blue)
+![Version](https://img.shields.io/badge/Version-0.6.1_Beta-blue)
 ![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 ![Price](https://img.shields.io/badge/Price-Free-green)
 
 Aplicación gratuita para Windows que permite registrar manualmente monturas, mascotas, intentos de farmeo y drops legendarios de varios personajes de WoW.
 
-**[Descargar 0.6.0 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.0-beta)** · [Cambios](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
+**[Descargar 0.6.1 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.1-beta)** · [Cambios](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
 [English](README.md) | [Deutsch](README_DE.md) | Español
 
-## Novedades de 0.6.0 Beta
+## Novedades de 0.6.1 Beta
 
-- Primera beta pública: colección y seguimiento de farmeo de mascotas junto a monturas y drops legendarios.
-- Añadidas 88 mascotas de bandas y mazmorras disponibles hasta Legion: 78 de bandas y 10 de mazmorras.
-- Catálogo de mascotas desplegable por expansión de la instancia y después por banda o mazmorra.
-- Registro de ejemplares de 0/3 a 3/3 con botones más/menos y selección de objetivos mediante la estrella.
-- Búsqueda y filtros por progreso de colección u objetivos; se respeta el límite de expansión seleccionado.
-- Incluidos los 88 iconos de mascotas, también los que faltaban de Asedio de Orgrimmar, Warlords of Draenor y Legion.
-- Versión de aplicación y archivo actualizada a 0.6.0 Beta.
+- Catálogo limitado a **78 mascotas de bandas**.
+- Eliminadas las **10 mascotas de mazmorras y eventos de mazmorra**, incluidas Minas de la Muerte, Monasterio Escarlata y la versión de mazmorra de Zul'Aman.
+- Conservados los datos y las imágenes de las mascotas de bandas restantes.
+- Se mantienen los grupos desplegables, el registro de 0/3 a 3/3 ejemplares, la búsqueda y los objetivos de farmeo.
+- Versión mostrada en la aplicación actualizada a **0.6.1 Beta**.
 
 ## Farmeo y seguimiento de legendarios
 
@@ -51,9 +49,9 @@ Busca en el catálogo, marca las monturas que ya tienes y selecciona tus objetiv
 
 ## Primeros pasos
 
-1. Descarga **v0.6.0-beta.zip** desde los Assets de la versión.
+1. Descarga **v0.6.1-beta.zip** desde los Assets de la versión.
 2. Extrae el archivo completo.
-3. Abre la carpeta incluida **v0.6.0-beta** y ejecuta **LootChronicle.exe**.
+3. Abre la carpeta incluida **v0.6.1-beta** y ejecuta **LootChronicle.exe**.
 4. Elige idioma y expansión.
 5. Añade personajes y selecciona objetivos de monturas.
 6. Asigna los legendarios al personaje correspondiente.
@@ -84,17 +82,13 @@ Crea una copia de seguridad antes de actualizar. Los datos personales se guardan
 
 `%LOCALAPPDATA%\LootChronicle`
 
-## VirusTotal y SHA-256 — 0.6.0 Beta
+## VirusTotal y SHA-256 — 0.6.1 Beta
 
-La EXE final y la EXE del ZIP se han comprobado. Ambos hashes coinciden con el identificador del informe.
+[Informe de VirusTotal](https://www.virustotal.com/gui/file/743318a264af67b3bf483fa2f95fc8018337398b0881a1b8036c2e939b635811/detection) — **0/66 detecciones**, comprobado el 14 de diciembre de 2026.
 
-[Informe de VirusTotal](https://www.virustotal.com/gui/file/d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f/detection)
+**SHA-256 de la EXE correspondiente al informe:** `743318a264af67b3bf483fa2f95fc8018337398b0881a1b8036c2e939b635811`
 
-**LootChronicle.exe SHA-256:** `d44cb36548247f875a70145abf8e6c339be479231dde22eb9a706f6436fd6c6f`
-
-**v0.6.0-beta.zip SHA-256:** `54abb2fcba0ef8e6a2a6b3e48aa300285787875fe96d2559e3299fa6cdccf313`
-
-El hash de la EXE del ZIP debe coincidir con el identificador del informe. Un análisis no garantiza la seguridad; cada compilación nueva requiere otra comprobación.
+Compara el hash de la EXE con el informe. Solo corresponde a ese archivo exacto; una nueva compilación necesita otra comprobación. GitHub muestra la suma del ZIP en el archivo de la versión tras subirlo.
 
 ## Beta pública
 
@@ -102,7 +96,7 @@ Todavía puede haber errores, duplicados y datos de farmeo incorrectos. Comunica
 
 El filtro de expansión no verifica la disponibilidad, probabilidades o reinicios de cada servidor privado.
 
-## Actualizaciones previstas — no incluidas en 0.6.0
+## Actualizaciones previstas — no incluidas en 0.6.1
 
 - Aplicaciones complementarias para Android y iPhone.
 - Sincronización opcional entre PC y móvil mediante Azure.
