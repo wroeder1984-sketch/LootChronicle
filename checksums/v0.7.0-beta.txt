@@ -1,0 +1,2 @@
+ba7788800e67b110d67b0370d2a6effb1c9f7cde2e2b201f5441a208e1e44069  LootChronicle.exe
+37e819ee8bad9266e83115fe1287f82620e2a8fc8d094e60d5ef564b778d32e3  LootChronicle-0.7.0-beta-win-x64.zip
