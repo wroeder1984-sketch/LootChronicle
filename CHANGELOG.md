@@ -2,6 +2,62 @@
 
 Changes are listed by release, newest first. Each release includes English, German and Spanish notes.
 
+## [0.7.0 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.7.0-beta) — 2026-12-15
+
+### English
+
+- Added an offline, eight-topic guide covering setup, characters, mount targets, runs and drops, catalog drop chances, raid pets, legendaries and backups.
+- Open the guide using **Guide**, **F1**, or the button in the version introduction.
+- Added topic selection, Back/Next navigation and scrolling for smaller windows.
+- The guide supports English, German and Spanish. Switching its language preserves the selected topic and leaves the rest of the app's language unchanged.
+- Added **14 manually supplied mount drop chances**, displayed as fixed percentages per attempt in the mount list and selected mount's preview.
+- Mounts without a valid recorded drop chance leave that area empty.
+- Farming retains character and combined attempt counters, previous-attempt entries and separate obtained-drop tracking.
+- Updated application and executable version information to **0.7.0 Beta**.
+
+### Deutsch
+
+- Offline-Anleitung mit acht Themen ergänzt: Einrichtung, Charaktere, Mount-Farmziele, Runs und Drops, Katalog-Dropchancen, Raid-Haustiere, Legendaries und Backups.
+- Anleitung über **Anleitung**, **F1** oder den Button im Neuigkeitenfenster öffnen.
+- Themenauswahl, Zurück/Weiter und Scrollbereiche für kleinere Fenster ergänzt.
+- Anleitung vollständig auf Deutsch, Englisch und Spanisch. Sprachwechsel behält das Thema bei und verändert nicht die restliche Programmsprache.
+- **14 manuell vorgegebene Mount-Dropchancen** ergänzt; als feste Prozentwerte pro Versuch in Mount-Liste und Vorschau sichtbar.
+- Ohne gültige hinterlegte Dropchance bleibt dieser Bereich leer.
+- Farming behält Versuchszähler pro Charakter und insgesamt, frühere Versuche und die getrennte Erfassung erhaltener Drops.
+- Programm- und EXE-Versionsangaben auf **0.7.0 Beta** aktualisiert.
+
+### Español
+
+- Nueva guía sin conexión con ocho temas: configuración, personajes, objetivos de monturas, intentos y botín, probabilidades del catálogo, mascotas de bandas, legendarios y copias.
+- Acceso mediante **Guía**, **F1** o el botón de novedades.
+- Selección de temas, navegación Anterior/Siguiente y desplazamiento en ventanas pequeñas.
+- Guía disponible en inglés, alemán y español. Cambiar su idioma conserva el tema y no cambia el idioma del resto de la aplicación.
+- Añadidas **14 probabilidades de botín indicadas manualmente**, como porcentajes fijos por intento en la lista de monturas y su vista previa.
+- Las monturas sin un valor válido registrado dejan esa zona vacía.
+- Farmeo conserva los contadores por personaje y totales, los intentos anteriores y el registro separado del botín obtenido.
+- Información de versión de la aplicación y del ejecutable actualizada a **0.7.0 Beta**.
+
+### Manually supplied catalog drop chances
+
+| Mount | Chance per attempt |
+|---|---:|
+| Ashes of Al'ar | 1.9% |
+| Astral Cloud Serpent | 1% |
+| Blue Drake | 1% |
+| Drake of the North Wind | 0.9% |
+| Drake of the South Wind | 1% |
+| Experiment 12-B | 2% |
+| Fiery Warhorse | 0.9% |
+| Armored Razzashi Raptor | 0.7% |
+| Blazing Drake | 2% |
+| Mimiron's Head | 9% |
+| Pureblood Fire Hawk | 1% |
+| Swift Zulian Panther | 1.09% |
+| Invincible | 1% |
+| Vitreous Stone Drake | 0.6% |
+
+These are manually supplied catalog values per attempt; server rules may differ. The catalog remains at 626 mounts and 78 raid pets.
+
 ## [0.6.1 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.1-beta) — 2026-12-14
 
 ### English
