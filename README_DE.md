@@ -2,24 +2,48 @@
 
 **Deine Sammlung. Deine Charaktere. Deine Farming-Checkliste.**
 
-![Version](https://img.shields.io/badge/Version-0.6.1_Beta-blue)
+![Version](https://img.shields.io/badge/Version-0.7.0_Beta-blue)
 ![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 ![Price](https://img.shields.io/badge/Price-Free-green)
 
 Kostenlose Windows-Anwendung zur manuellen Verwaltung von WoW-Mounts, Haustieren, Farmversuchen und Legendary-Drops über mehrere Charaktere.
 
-**[0.6.1 Beta herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.1-beta)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
+**[0.7.0 Beta herunterladen](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.7.0-beta)** · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
 [English](README.md) | Deutsch | [Español](README_ES.md)
 
-## Neu in 0.6.1 Beta
+## Neu in 0.7.0 Beta
 
-- Haustier-Katalog auf **78 Raid-Haustiere** begrenzt.
-- Alle **10 Dungeon- und Dungeon-Event-Pets** entfernt, darunter Todesminen, Scharlachrotes Kloster und die Dungeon-Version von Zul'Aman.
-- Daten und Bilder aller verbleibenden Raid-Haustiere beibehalten.
-- Erweiterungen und Raids bleiben aufklappbar; Besitz von 0/3 bis 3/3, Suche und Farmziele stehen weiterhin zur Verfügung.
-- Versionsanzeige im Programm auf **0.6.1 Beta** aktualisiert.
+- Offline-Anleitung mit acht Themen ergänzt: Einrichtung, Charaktere, Mount-Farmziele, Runs und Drops, Katalog-Dropchancen, Raid-Haustiere, Legendaries und Backups.
+- Anleitung über **Anleitung**, **F1** oder den Button im Neuigkeitenfenster öffnen.
+- Themenauswahl, Zurück/Weiter und Scrollbereiche für kleinere Fenster ergänzt.
+- Anleitung vollständig auf Deutsch, Englisch und Spanisch. Sprachwechsel behält das Thema bei und verändert nicht die restliche Programmsprache.
+- **14 manuell vorgegebene Mount-Dropchancen** ergänzt; als feste Prozentwerte pro Versuch in Mount-Liste und Vorschau sichtbar.
+- Ohne gültige hinterlegte Dropchance bleibt dieser Bereich leer.
+- Farming behält Versuchszähler pro Charakter und insgesamt, frühere Versuche und die getrennte Erfassung erhaltener Drops.
+- Programm- und EXE-Versionsangaben auf **0.7.0 Beta** aktualisiert.
+
+## Mount-Dropchancen
+
+Der Katalog zeigt manuell vorgegebene, feste Prozentwerte pro Versuch. Werte können je Server abweichen; sie werden nicht aus Versuchszahlen berechnet. Enthalten bleiben 626 Mounts und 78 Raid-Haustiere.
+
+| Mount | Chance per attempt |
+|---|---:|
+| Ashes of Al'ar | 1.9% |
+| Astral Cloud Serpent | 1% |
+| Blue Drake | 1% |
+| Drake of the North Wind | 0.9% |
+| Drake of the South Wind | 1% |
+| Experiment 12-B | 2% |
+| Fiery Warhorse | 0.9% |
+| Armored Razzashi Raptor | 0.7% |
+| Blazing Drake | 2% |
+| Mimiron's Head | 9% |
+| Pureblood Fire Hawk | 1% |
+| Swift Zulian Panther | 1.09% |
+| Invincible | 1% |
+| Vitreous Stone Drake | 0.6% |
 
 ## Farming und Legendary-Tracking
 
@@ -49,13 +73,14 @@ Durchsuche den Katalog, markiere bereits erhaltene Mounts und wähle mit dem Ste
 
 ## Erste Schritte
 
-1. **v0.6.1-beta.zip** unter den Assets des Releases herunterladen.
+1. **LootChronicle-0.7.0-beta-win-x64.zip** unter den Assets des Releases herunterladen.
 2. Das vollständige Archiv entpacken.
-3. Den enthaltenen Ordner **v0.6.1-beta** öffnen und **LootChronicle.exe** starten.
+3. Den enthaltenen Ordner **v0.7.0-beta** öffnen und **LootChronicle.exe** starten.
 4. Sprache und Erweiterung auswählen.
 5. Charaktere anlegen und Mount-Farmziele auswählen.
 6. Legendary-Ziele dem gewünschten Charakter zuordnen.
 7. Unter Farming erledigte Versuche eintragen.
+8. **Anleitung** links oben oder **F1** öffnet die Einführung mit acht Themen.
 
 Eine Installation ist nicht erforderlich. Die .NET-Laufzeit ist enthalten. Das vollständige Archiv entpacken, damit die Schriftlizenz erhalten bleibt.
 
@@ -65,7 +90,7 @@ Die Veröffentlichung ist eine Windows-x64-Anwendung auf Basis von .NET 10/WPF.
 
 - Automatisches Speichern.
 - Manuelle und automatische Backups mit Wiederherstellung.
-- Farmingstatistiken und Wahrscheinlichkeitsberechnungen.
+- Statistiken über Farmversuche.
 - Einstellbare Reset-Zeiten.
 - Themes und Schriftgrößeneinstellungen.
 - Update-Prüfung.
@@ -82,13 +107,15 @@ Vor einem Update bitte ein Backup erstellen. Deine Benutzerdaten liegen getrennt
 
 `%LOCALAPPDATA%\LootChronicle`
 
-## VirusTotal und SHA-256 — 0.6.1 Beta
+## SHA-256 — 0.7.0 Beta
 
-[VirusTotal-Bericht](https://www.virustotal.com/gui/file/743318a264af67b3bf483fa2f95fc8018337398b0881a1b8036c2e939b635811/detection) — **0/66 Erkennungen**, geprüft am 14.12.2026.
+Diese Prüfsummen gehören zum bereitgestellten Paket **LootChronicle-0.7.0-beta-win-x64.zip** und seiner EXE.
 
-**SHA-256 der EXE, für die dieser Bericht gilt:** `743318a264af67b3bf483fa2f95fc8018337398b0881a1b8036c2e939b635811`
+**LootChronicle.exe:** `ba7788800e67b110d67b0370d2a6effb1c9f7cde2e2b201f5441a208e1e44069`
 
-Den Hash der EXE mit dem Bericht vergleichen. Er gilt nur für diese konkrete Datei; ein neuer Build benötigt eine neue Prüfung. Die ZIP-Prüfsumme zeigt GitHub nach dem Upload am Release-Asset an.
+**LootChronicle-0.7.0-beta-win-x64.zip:** `37e819ee8bad9266e83115fe1287f82620e2a8fc8d094e60d5ef564b778d32e3`
+
+Die EXE im ZIP wurde mit der fertigen EXE abgeglichen. Ein VirusTotal-Bericht für genau diesen Build ist noch nicht ergänzt. Ein Neubau verändert den Hash.
 
 ## Öffentliche Beta
 
@@ -96,7 +123,7 @@ Katalogfehler, Duplikate und falsche Farmingangaben sind weiterhin möglich. Bit
 
 Der Erweiterungsfilter prüft nicht die Verfügbarkeit, Dropchancen oder Reset-Regeln jedes Privatservers.
 
-## Geplante Updates — noch nicht in 0.6.1 enthalten
+## Geplante Updates — noch nicht in 0.7.0 enthalten
 
 - Begleitende Apps für Android und iPhone.
 - Optionale Synchronisierung zwischen PC und Handy über Azure.
