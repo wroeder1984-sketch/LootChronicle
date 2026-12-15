@@ -2,24 +2,48 @@
 
 **Tu colección. Tus personajes. Tu lista de farmeo.**
 
-![Version](https://img.shields.io/badge/Version-0.6.1_Beta-blue)
+![Version](https://img.shields.io/badge/Version-0.7.0_Beta-blue)
 ![Expansions](https://img.shields.io/badge/Expansions-Classic_to_Legion-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 ![Price](https://img.shields.io/badge/Price-Free-green)
 
 Aplicación gratuita para Windows que permite registrar manualmente monturas, mascotas, intentos de farmeo y drops legendarios de varios personajes de WoW.
 
-**[Descargar 0.6.1 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.6.1-beta)** · [Cambios](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
+**[Descargar 0.7.0 Beta](https://github.com/wroeder1984-sketch/LootChronicle/releases/tag/v0.7.0-beta)** · [Cambios](CHANGELOG.md) · [Discord](https://discord.gg/ZBUZF6MrjV)
 
 [English](README.md) | [Deutsch](README_DE.md) | Español
 
-## Novedades de 0.6.1 Beta
+## Novedades de 0.7.0 Beta
 
-- Catálogo limitado a **78 mascotas de bandas**.
-- Eliminadas las **10 mascotas de mazmorras y eventos de mazmorra**, incluidas Minas de la Muerte, Monasterio Escarlata y la versión de mazmorra de Zul'Aman.
-- Conservados los datos y las imágenes de las mascotas de bandas restantes.
-- Se mantienen los grupos desplegables, el registro de 0/3 a 3/3 ejemplares, la búsqueda y los objetivos de farmeo.
-- Versión mostrada en la aplicación actualizada a **0.6.1 Beta**.
+- Nueva guía sin conexión con ocho temas: configuración, personajes, objetivos de monturas, intentos y botín, probabilidades del catálogo, mascotas de bandas, legendarios y copias.
+- Acceso mediante **Guía**, **F1** o el botón de novedades.
+- Selección de temas, navegación Anterior/Siguiente y desplazamiento en ventanas pequeñas.
+- Guía disponible en inglés, alemán y español. Cambiar su idioma conserva el tema y no cambia el idioma del resto de la aplicación.
+- Añadidas **14 probabilidades de botín indicadas manualmente**, como porcentajes fijos por intento en la lista de monturas y su vista previa.
+- Las monturas sin un valor válido registrado dejan esa zona vacía.
+- Farmeo conserva los contadores por personaje y totales, los intentos anteriores y el registro separado del botín obtenido.
+- Información de versión de la aplicación y del ejecutable actualizada a **0.7.0 Beta**.
+
+## Probabilidades de botín de monturas
+
+El catálogo muestra porcentajes fijos por intento indicados manualmente. Pueden variar según el servidor; no se calculan a partir del número de intentos. Se mantienen 626 monturas y 78 mascotas de bandas.
+
+| Mount | Chance per attempt |
+|---|---:|
+| Ashes of Al'ar | 1.9% |
+| Astral Cloud Serpent | 1% |
+| Blue Drake | 1% |
+| Drake of the North Wind | 0.9% |
+| Drake of the South Wind | 1% |
+| Experiment 12-B | 2% |
+| Fiery Warhorse | 0.9% |
+| Armored Razzashi Raptor | 0.7% |
+| Blazing Drake | 2% |
+| Mimiron's Head | 9% |
+| Pureblood Fire Hawk | 1% |
+| Swift Zulian Panther | 1.09% |
+| Invincible | 1% |
+| Vitreous Stone Drake | 0.6% |
 
 ## Farmeo y seguimiento de legendarios
 
@@ -49,13 +73,14 @@ Busca en el catálogo, marca las monturas que ya tienes y selecciona tus objetiv
 
 ## Primeros pasos
 
-1. Descarga **v0.6.1-beta.zip** desde los Assets de la versión.
+1. Descarga **LootChronicle-0.7.0-beta-win-x64.zip** desde los Assets de la versión.
 2. Extrae el archivo completo.
-3. Abre la carpeta incluida **v0.6.1-beta** y ejecuta **LootChronicle.exe**.
+3. Abre la carpeta incluida **v0.7.0-beta** y ejecuta **LootChronicle.exe**.
 4. Elige idioma y expansión.
 5. Añade personajes y selecciona objetivos de monturas.
 6. Asigna los legendarios al personaje correspondiente.
 7. Abre Farmeo y registra los intentos completados.
+8. Abre **Guía** en la parte superior izquierda o pulsa **F1** para consultar los ocho temas.
 
 No requiere instalación. Incluye el entorno de ejecución de .NET. Extrae todo el archivo para conservar la licencia de la fuente.
 
@@ -65,7 +90,7 @@ La versión es una aplicación Windows x64 basada en .NET 10/WPF.
 
 - Guardado automático.
 - Copias de seguridad manuales y automáticas con restauración.
-- Estadísticas y cálculos de probabilidad.
+- Estadísticas de intentos de farmeo.
 - Horarios de reinicio configurables.
 - Temas y tamaños de letra.
 - Comprobación de actualizaciones.
@@ -82,13 +107,15 @@ Crea una copia de seguridad antes de actualizar. Los datos personales se guardan
 
 `%LOCALAPPDATA%\LootChronicle`
 
-## VirusTotal y SHA-256 — 0.6.1 Beta
+## SHA-256 — 0.7.0 Beta
 
-[Informe de VirusTotal](https://www.virustotal.com/gui/file/743318a264af67b3bf483fa2f95fc8018337398b0881a1b8036c2e939b635811/detection) — **0/66 detecciones**, comprobado el 14 de diciembre de 2026.
+Estas sumas corresponden al paquete **LootChronicle-0.7.0-beta-win-x64.zip** y su ejecutable.
 
-**SHA-256 de la EXE correspondiente al informe:** `743318a264af67b3bf483fa2f95fc8018337398b0881a1b8036c2e939b635811`
+**LootChronicle.exe:** `ba7788800e67b110d67b0370d2a6effb1c9f7cde2e2b201f5441a208e1e44069`
 
-Compara el hash de la EXE con el informe. Solo corresponde a ese archivo exacto; una nueva compilación necesita otra comprobación. GitHub muestra la suma del ZIP en el archivo de la versión tras subirlo.
+**LootChronicle-0.7.0-beta-win-x64.zip:** `37e819ee8bad9266e83115fe1287f82620e2a8fc8d094e60d5ef564b778d32e3`
+
+La EXE del ZIP se ha comparado con el ejecutable final. Todavía no se ha añadido un informe de VirusTotal para esta compilación exacta. Una nueva compilación cambia el hash.
 
 ## Beta pública
 
@@ -96,7 +123,7 @@ Todavía puede haber errores, duplicados y datos de farmeo incorrectos. Comunica
 
 El filtro de expansión no verifica la disponibilidad, probabilidades o reinicios de cada servidor privado.
 
-## Actualizaciones previstas — no incluidas en 0.6.1
+## Actualizaciones previstas — no incluidas en 0.7.0
 
 - Aplicaciones complementarias para Android y iPhone.
 - Sincronización opcional entre PC y móvil mediante Azure.
